@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://rec242.com/",
+      "permanent": false
+    }
+  ]
+}
