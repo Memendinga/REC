@@ -72,7 +72,7 @@ footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
     <h2>L'assistance funérailles du groupe REC 242</h2>
     <ul class="kit"><li>Une assistance funérailles en cas de décès d'un proche</li><li>Une assistance pour vos proches dans ce moment difficile</li><li>Une protection pour vos ascendants (parents) et vos descendants (enfants)</li><li>Un tarif groupe préférentiel, négocié par REC 242 pour ses membres</li></ul>
     <p class="aide" style="margin-top:10px">Les montants des garanties et des cotisations vous sont présentés par l'équipe REC 242. Offre réservée aux membres REC 242.</p>
-    <p style="margin-top:12px;background:#fff7d6;border:1.5px solid #f2b705;border-radius:10px;padding:10px 12px"><strong>Votre code membre : REC242.</strong> Chez notre partenaire, donnez ce code et demandez le tarif préférentiel réservé aux membres REC 242. L'équipe REC 242 vous communique ses coordonnées.</p>
+    <p style="margin-top:12px;background:#fff7d6;border:1.5px solid #f2b705;border-radius:10px;padding:10px 12px"><strong>Tout passe par REC 242.</strong> Inscrivez-vous sur la liste du groupe REC 242 avec ce formulaire ou directement à la direction de REC 242 (165, rue Charles de Foucauld, centre-ville de Brazzaville). L'équipe vous contacte ensuite pour la souscription.</p>
   </div>
 
   <div class="carte" id="bloc-form">
@@ -82,8 +82,14 @@ footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
       <label class="q" for="nom">Nom et prénom <span class="req">*</span></label>
 <input type="text" id="nom" autocomplete="name">
 
-      <label class="q" for="tel">Téléphone (WhatsApp) <span class="req">*</span></label>
+      <label class="q" for="tel">Numéro de téléphone (appels) <span class="req">*</span></label>
 <input type="tel" id="tel" inputmode="tel" placeholder="06 000 00 00" autocomplete="tel">
+
+      <label class="q" for="wa">Numéro WhatsApp <span class="req">*</span></label>
+<p class="aide">Le même que le téléphone ? Écrivez-le à nouveau.</p><input type="tel" id="wa" inputmode="tel" placeholder="06 000 00 00" autocomplete="tel">
+
+      <label class="q" for="email">Adresse e-mail </label>
+<p class="aide">Facultatif si vous n'en avez pas.</p><input type="email" id="email" inputmode="email" placeholder="exemple@gmail.com" autocomplete="email">
 
       <label class="q" for="ville">Ville <span class="req">*</span></label>
 <select id="ville"><option value="">Choisir…</option><option>Brazzaville</option><option>Pointe-Noire</option><option>Dolisie</option><option>Oyo</option><option>Owando</option><option>Nkayi</option><option value="autre">Autre</option></select>
@@ -97,9 +103,6 @@ footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
 
       <label class="q">Êtes-vous membre de REC 242 ? <span class="req">*</span></label>
 <div class="choix"><label><input type="radio" name="membre" value="Oui, je suis adhérent(e)"> Oui, je suis adhérent(e)</label><label><input type="radio" name="membre" value="Non, mais je souhaite adhérer"> Non, mais je souhaite adhérer</label><label><input type="radio" name="membre" value="Non, je veux d&#x27;abord en savoir plus"> Non, je veux d'abord en savoir plus</label></div>
-
-      <label class="q">Comment préférez-vous être contacté(e) ? <span class="req">*</span></label>
-<p class="aide">Vous pouvez cocher plusieurs choix.</p><div class="choix"><label><input type="checkbox" name="contact" value="WhatsApp"> WhatsApp</label><label><input type="checkbox" name="contact" value="Appel téléphonique"> Appel téléphonique</label><label><input type="checkbox" name="contact" value="E-mail"> E-mail</label></div>
 
       <p class="erreur" id="erreur">Merci de remplir tous les champs marqués d'une *.</p>
 
@@ -126,7 +129,7 @@ footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
 (function(){
   var OFFRE = "Assistance funérailles REC 242 (garantie prévoyance)";
   var WA = "242067257950";
-  var Q = [{"id": "nom", "type": "text", "label": "Nom et prénom", "msg": "Nom et prénom"}, {"id": "tel", "type": "tel", "label": "Téléphone (WhatsApp)", "msg": "Téléphone"}, {"id": "ville", "type": "select", "label": "Ville", "msg": "Ville"}, {"id": "proteger", "type": "check", "label": "Qui voulez-vous protéger ?", "msg": "Personnes à protéger"}, {"id": "nombre", "type": "select", "label": "Nombre de personnes à couvrir", "msg": "Nombre de personnes"}, {"id": "membre", "type": "radio", "label": "Êtes-vous membre de REC 242 ?", "msg": "Membre REC 242"}, {"id": "contact", "type": "check", "label": "Comment préférez-vous être contacté(e) ?", "msg": "Contact préféré"}];
+  var Q = [{"id": "nom", "type": "text", "label": "Nom et prénom", "msg": "Nom et prénom"}, {"id": "tel", "type": "tel", "label": "Numéro de téléphone (appels)", "msg": "Téléphone"}, {"id": "wa", "type": "tel", "label": "Numéro WhatsApp", "msg": "WhatsApp"}, {"id": "email", "type": "email", "label": "Adresse e-mail", "req": false, "msg": "E-mail"}, {"id": "ville", "type": "select", "label": "Ville", "msg": "Ville"}, {"id": "proteger", "type": "check", "label": "Qui voulez-vous protéger ?", "msg": "Personnes à protéger"}, {"id": "nombre", "type": "select", "label": "Nombre de personnes à couvrir", "msg": "Nombre de personnes"}, {"id": "membre", "type": "radio", "label": "Êtes-vous membre de REC 242 ?", "msg": "Membre REC 242"}];
   var f = document.getElementById("form");
   Q.forEach(function(q){
     var s = document.getElementById(q.id + "-autre");
