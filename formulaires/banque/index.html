@@ -63,7 +63,7 @@ footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
 <section class="hero">
   <span class="badge">Opportunité du réseau REC 242</span>
   <h1>Des services bancaires adaptés et des offres de financement pour vos activités</h1>
-  <p>REC 242 accompagne ses membres pour obtenir, auprès d'une banque partenaire, des services bancaires adaptés à leurs activités et des offres de financement.</p>
+  <p>Pour les entreprises déjà en activité : REC 242 accompagne ses membres pour obtenir, auprès d'une banque partenaire, des services bancaires adaptés à leurs activités et des offres de financement.</p>
   <p class="note-hero">Dites-nous ce qui vous intéresse : l'équipe REC 242 vous recontacte.</p>
 </section>
 
@@ -71,6 +71,7 @@ footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
   <div class="carte">
     <h2>Ce que REC 242 vous apporte</h2>
     <ul class="kit"><li>Un accompagnement de REC 242 pour obtenir des services bancaires adaptés à vos activités</li><li>Des services bancaires adaptés aux membres REC 242 : ouverture et gestion de compte, facilités de paiement</li><li>Des offres de financement pour vos activités</li></ul>
+    <p style="margin-top:12px"><strong>Pour qui ?</strong> Les membres REC 242 dont l'entreprise est déjà en activité, formelle ou encore informelle (commerçants, artisans, prestataires, PME). Les projets pas encore démarrés ne sont pas concernés par cette offre.</p>
     <p class="aide" style="margin-top:10px">L'étude de votre dossier et l'octroi d'un financement restent soumis aux conditions et aux critères de la banque partenaire.</p>
   </div>
 
@@ -92,7 +93,10 @@ footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
 <p class="aide">Par exemple : commerce de pagnes, boutique alimentaire, salon de coiffure, agriculture…</p><input type="text" id="activite">
 
       <label class="q">Quelle est la situation de votre activité ? <span class="req">*</span></label>
-<div class="choix"><label><input type="radio" name="statut" value="Activité informelle (non déclarée)"> Activité informelle (non déclarée)</label><label><input type="radio" name="statut" value="Commerçant(e) avec patente ou carte de commerçant"> Commerçant(e) avec patente ou carte de commerçant</label><label><input type="radio" name="statut" value="Entreprise formalisée (RCCM, NIU)"> Entreprise formalisée (RCCM, NIU)</label><label><input type="radio" name="statut" value="Projet pas encore démarré"> Projet pas encore démarré</label></div>
+<div class="choix"><label><input type="radio" name="statut" value="Activité informelle (non déclarée)"> Activité informelle (non déclarée)</label><label><input type="radio" name="statut" value="Commerçant(e) avec patente ou carte de commerçant"> Commerçant(e) avec patente ou carte de commerçant</label><label><input type="radio" name="statut" value="Entreprise formalisée (RCCM, NIU)"> Entreprise formalisée (RCCM, NIU)</label></div>
+
+      <label class="q">Depuis combien de temps votre activité existe-t-elle ? <span class="req">*</span></label>
+<div class="choix"><label><input type="radio" name="anciennete" value="Moins d&#x27;1 an"> Moins d'1 an</label><label><input type="radio" name="anciennete" value="1 à 3 ans"> 1 à 3 ans</label><label><input type="radio" name="anciennete" value="Plus de 3 ans"> Plus de 3 ans</label></div>
 
       <label class="q">Avez-vous déjà un compte bancaire ? <span class="req">*</span></label>
 <div class="choix"><label><input type="radio" name="compte" value="Non, aucun compte"> Non, aucun compte</label><label><input type="radio" name="compte" value="Oui, un compte personnel"> Oui, un compte personnel</label><label><input type="radio" name="compte" value="Oui, un compte professionnel"> Oui, un compte professionnel</label></div>
@@ -137,7 +141,7 @@ footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
 (function(){
   var OFFRE = "Banque partenaire : services bancaires et financement";
   var WA = "242067257950";
-  var Q = [{"id": "nom", "type": "text", "label": "Nom et prénom", "msg": "Nom et prénom"}, {"id": "tel", "type": "tel", "label": "Téléphone (WhatsApp)", "msg": "Téléphone"}, {"id": "ville", "type": "select", "label": "Ville", "msg": "Ville"}, {"id": "activite", "type": "text", "label": "Votre activité", "msg": "Activité"}, {"id": "statut", "type": "radio", "label": "Quelle est la situation de votre activité ?", "msg": "Situation de l'activité"}, {"id": "compte", "type": "radio", "label": "Avez-vous déjà un compte bancaire ?", "msg": "Compte bancaire actuel"}, {"id": "services", "type": "check", "label": "Quels services vous intéressent ?", "msg": "Services souhaités"}, {"id": "besoin", "type": "textarea", "label": "Si vous cherchez un financement : pour quoi faire et quel montant environ ?", "req": false, "msg": "Besoin de financement"}, {"id": "membre", "type": "radio", "label": "Êtes-vous membre de REC 242 ?", "msg": "Membre REC 242"}, {"id": "contact", "type": "check", "label": "Comment préférez-vous être contacté(e) ?", "msg": "Contact préféré"}, {"id": "autor", "type": "radio", "label": "Acceptez-vous que REC 242 transmette vos coordonnées à sa banque partenaire ?", "msg": "Transmission des coordonnées à la banque"}];
+  var Q = [{"id": "nom", "type": "text", "label": "Nom et prénom", "msg": "Nom et prénom"}, {"id": "tel", "type": "tel", "label": "Téléphone (WhatsApp)", "msg": "Téléphone"}, {"id": "ville", "type": "select", "label": "Ville", "msg": "Ville"}, {"id": "activite", "type": "text", "label": "Votre activité", "msg": "Activité"}, {"id": "statut", "type": "radio", "label": "Quelle est la situation de votre activité ?", "msg": "Situation de l'activité"}, {"id": "anciennete", "type": "radio", "label": "Depuis combien de temps votre activité existe-t-elle ?", "msg": "Ancienneté de l'activité"}, {"id": "compte", "type": "radio", "label": "Avez-vous déjà un compte bancaire ?", "msg": "Compte bancaire actuel"}, {"id": "services", "type": "check", "label": "Quels services vous intéressent ?", "msg": "Services souhaités"}, {"id": "besoin", "type": "textarea", "label": "Si vous cherchez un financement : pour quoi faire et quel montant environ ?", "req": false, "msg": "Besoin de financement"}, {"id": "membre", "type": "radio", "label": "Êtes-vous membre de REC 242 ?", "msg": "Membre REC 242"}, {"id": "contact", "type": "check", "label": "Comment préférez-vous être contacté(e) ?", "msg": "Contact préféré"}, {"id": "autor", "type": "radio", "label": "Acceptez-vous que REC 242 transmette vos coordonnées à sa banque partenaire ?", "msg": "Transmission des coordonnées à la banque"}];
   var f = document.getElementById("form");
   Q.forEach(function(q){
     var s = document.getElementById(q.id + "-autre");
