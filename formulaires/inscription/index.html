@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inscription gratuite à REC 242 | Réseau des Entrepreneurs Congolais</title>
+<meta name="description" content="Inscrivez-vous gratuitement à REC 242, le Réseau des Entrepreneurs Congolais : recevez les invitations aux événements, les opportunités d'affaires et les actualités du réseau.">
+<meta property="og:title" content="Inscription gratuite – REC 242, Réseau des Entrepreneurs Congolais">
+<meta property="og:description" content="Inscrivez-vous gratuitement à REC 242, le Réseau des Entrepreneurs Congolais : recevez les invitations aux événements, les opportunités d'affaires et les actualités du réseau.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--vert:#0f6b2f;--vert-f:#0a4a20;--vert-c:#e9f5ec;--or:#f2b705;--rouge:#d62828;--texte:#1d2b22;--gris:#5c6b61;--bord:#cfe0d4}
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--texte);background:#f4f8f5;line-height:1.5}
+header{background:#fff;border-bottom:4px solid var(--or);padding:12px 16px;text-align:center}
+header img{height:56px;width:auto}
+.hero{background:linear-gradient(135deg,var(--vert-f),var(--vert));color:#fff;padding:26px 18px 30px;text-align:center}
+.badge{display:inline-block;background:var(--or);color:var(--vert-f);font-weight:700;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.hero h1{font-size:1.45rem;line-height:1.25;margin:12px 0 6px;font-weight:800}
+.prix{display:inline-block;margin-top:8px;background:var(--rouge);color:#fff;font-weight:800;font-size:1.35rem;padding:6px 16px;border-radius:10px}
+.hero p{margin:10px auto 0;max-width:560px;opacity:.95;font-size:.95rem}
+main{max-width:640px;margin:0 auto;padding:18px 14px 40px}
+.carte{background:#fff;border:1px solid var(--bord);border-radius:16px;padding:18px;margin-bottom:16px;box-shadow:0 2px 10px rgba(15,107,47,.06)}
+.carte h2{font-size:1.05rem;margin:0 0 10px;color:var(--vert-f)}
+.kit{list-style:none;padding:0;margin:0}
+.kit li{padding:7px 0 7px 30px;position:relative;border-bottom:1px dashed var(--bord);font-size:.95rem}
+.kit li:last-child{border-bottom:0}
+.kit li::before{content:"✓";position:absolute;left:4px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--vert);color:#fff;font-size:.75rem;display:flex;align-items:center;justify-content:center;font-weight:700}
+details{margin-top:12px}
+summary{cursor:pointer;color:var(--vert);font-weight:600;font-size:.9rem}
+details img{width:100%;height:auto;border-radius:10px;margin-top:10px;display:block}
+label.q{display:block;font-weight:600;font-size:.93rem;margin:16px 0 6px}
+label.q .req{color:var(--rouge)}
+.aide{font-size:.8rem;color:var(--gris);margin:-2px 0 6px}
+input[type=text],input[type=tel],input[type=email],input[type=date],select,textarea{width:100%;font:inherit;font-size:1rem;padding:12px;border:1.5px solid var(--bord);border-radius:10px;background:#fff;color:var(--texte)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--vert);box-shadow:0 0 0 3px rgba(15,107,47,.15)}
+textarea{min-height:84px;resize:vertical}
+.choix{display:grid;gap:8px}
+.choix label{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;border:1.5px solid var(--bord);border-radius:10px;font-size:.93rem;cursor:pointer;background:#fff}
+.choix input{margin-top:3px;accent-color:var(--vert);width:18px;height:18px;flex:none}
+.choix label:has(input:checked){border-color:var(--vert);background:var(--vert-c)}
+.cache{display:none}
+.erreur{color:var(--rouge);font-size:.85rem;margin-top:12px;display:none}
+button{width:100%;margin-top:22px;font:inherit;font-weight:700;font-size:1.05rem;color:#fff;background:#1fa855;border:0;border-radius:12px;padding:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px}
+button:active{transform:scale(.99)}
+.note{font-size:.8rem;color:var(--gris);margin-top:10px;text-align:center}
+#merci{display:none;text-align:center}
+#merci h2{font-size:1.2rem}
+#merci a.bouton{display:block;margin-top:14px;background:#1fa855;color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:12px}
+footer{background:var(--vert-f);color:#fff;text-align:center;padding:20px 14px;font-size:.88rem}
+footer a{color:var(--or);text-decoration:none;font-weight:600}
+footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
+
+.hero .note-hero{font-size:.8rem;opacity:.85;margin-top:10px}
+.carte p{margin:0 0 8px;font-size:.95rem}
+
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.compare div{border:1.5px solid var(--bord);border-radius:12px;padding:12px}
+.compare .ins{border-color:#1fa855;background:var(--vert-c)}
+.compare h3{margin:0 0 4px;font-size:.98rem;color:var(--vert-f)}
+.compare .tag{font-size:.75rem;font-weight:700;color:#fff;background:#1fa855;border-radius:999px;padding:2px 9px;display:inline-block;margin-bottom:6px}
+.compare .adh .tag{background:var(--or);color:var(--vert-f)}
+.compare ul{margin:6px 0 0;padding-left:18px;font-size:.86rem}
+.compare li{margin-bottom:4px}
+a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);font-weight:600;font-size:.92rem}
+@media(max-width:420px){.compare{grid-template-columns:1fr}}
+.carte p{margin:0 0 8px;font-size:.95rem}
+</style>
+</head>
+<body>
+<header><a href="https://www.rec242.com"><img src="/formulaires/img/logo-rec242.webp" alt="REC 242 – Réseau des Entrepreneurs Congolais"></a></header>
+
+<section class="hero">
+  <span class="badge">Inscription gratuite</span>
+  <h1>Rejoignez la communauté REC 242</h1>
+  <p>Inscrivez-vous gratuitement pour recevoir les invitations aux événements, les opportunités d'affaires et les actualités du réseau. Vous pourrez adhérer plus tard pour profiter de tous les avantages membres.</p>
+  <p class="note-hero">Plus de 1 200 entrepreneurs inscrits au réseau</p>
+</section>
+
+<main>
+  <div class="carte">
+    <h2>S'inscrire ou adhérer : quelle différence ?</h2>
+    <div class="compare">
+      <div class="ins">
+        <span class="tag">Gratuit</span>
+        <h3>Je m'inscris</h3>
+        <ul>
+          <li>Invitations aux événements et masterclass gratuites</li>
+          <li>Informations sur les opportunités d'affaires</li>
+          <li>Actualités du réseau</li>
+        </ul>
+      </div>
+      <div class="adh">
+        <span class="tag">Membre</span>
+        <h3>J'adhère</h3>
+        <ul>
+          <li>Tout ce que reçoit un inscrit</li>
+          <li>Tarifs réduits sur les ateliers et formations</li>
+          <li>Offres négociées pour les membres : banque, assurances, partenaires</li>
+          <li>Accompagnement, mises en relation et services du réseau</li>
+        </ul>
+      </div>
+    </div>
+    <a class="lien-adh" href="https://www.rec242.com/adherer">Vous voulez devenir membre tout de suite ? Adhérer à REC 242 →</a>
+  </div>
+
+  <div class="carte" id="bloc-form">
+    <h2>Mon inscription gratuite</h2>
+    <p class="aide" style="margin:0">Remplissez ce formulaire : vos coordonnées sont envoyées à l'équipe REC 242 sur WhatsApp.</p>
+    <form id="form" novalidate>
+      <label class="q" for="nom">Nom et prénom <span class="req">*</span></label>
+<input type="text" id="nom" autocomplete="name">
+
+      <label class="q" for="wa">Numéro WhatsApp <span class="req">*</span></label>
+<input type="tel" id="wa" inputmode="tel" placeholder="06 000 00 00" autocomplete="tel">
+
+      <label class="q" for="email">Adresse e-mail </label>
+<p class="aide">Facultatif si vous n'en avez pas.</p><input type="email" id="email" inputmode="email" placeholder="exemple@gmail.com" autocomplete="email">
+
+      <label class="q" for="ville">Ville <span class="req">*</span></label>
+<select id="ville"><option value="">Choisir…</option><option>Brazzaville</option><option>Pointe-Noire</option><option>Dolisie</option><option>Oyo</option><option>Owando</option><option>Nkayi</option><option value="Diaspora (hors du Congo)">Diaspora (hors du Congo)</option><option value="autre">Autre</option></select>
+<input type="text" id="ville-autre" class="cache" placeholder="Précisez" style="margin-top:8px">
+
+      <label class="q">Vous êtes… <span class="req">*</span></label>
+<div class="choix"><label><input type="radio" name="profil" value="Porteur de projet"> Porteur de projet (je n'ai pas encore démarré)</label><label><input type="radio" name="profil" value="Commerçant(e) ou activité informelle"> Commerçant(e) ou activité pas encore déclarée</label><label><input type="radio" name="profil" value="Entreprise en activité"> Chef d'entreprise (entreprise déclarée)</label><label><input type="radio" name="profil" value="Congolais(e) de la diaspora"> Congolais(e) de la diaspora</label><label><input type="radio" name="profil" value="Autre"> Autre</label></div>
+
+      <label class="q" for="activite">Votre activité ou votre projet <span class="req">*</span></label>
+<p class="aide">Par exemple : boutique alimentaire, couture, agriculture, transport, informatique…</p><input type="text" id="activite">
+
+      <label class="q">Qu'attendez-vous de REC 242 ? </label>
+<p class="aide">Facultatif. Vous pouvez cocher plusieurs choix.</p><div class="choix"><label><input type="checkbox" name="attentes" value="Trouver des clients et des partenaires"> Trouver des clients et des partenaires</label><label><input type="checkbox" name="attentes" value="Me former"> Me former</label><label><input type="checkbox" name="attentes" value="Trouver un financement"> Trouver un financement</label><label><input type="checkbox" name="attentes" value="Formaliser mon activité"> Formaliser mon activité</label><label><input type="checkbox" name="attentes" value="Être informé(e) des opportunités et des événements"> Être informé(e) des opportunités et des événements</label></div>
+
+      <label class="q" for="source">Comment avez-vous connu REC 242 ? </label>
+<select id="source"><option value="">Choisir… (facultatif)</option><option>TikTok</option><option>Facebook</option><option>WhatsApp</option><option>LinkedIn</option><option>Par un proche ou un membre</option><option>À la télévision ou dans la presse</option><option>Lors d'un événement</option><option value="autre">Autre</option></select>
+<input type="text" id="source-autre" class="cache" placeholder="Précisez" style="margin-top:8px">
+
+      <div class="choix" style="margin-top:18px"><label><input type="checkbox" name="accord" value="Oui"> J'accepte que REC 242 me contacte par WhatsApp, appel ou e-mail pour m'informer de ses activités. <span class="req">*</span></label></div>
+
+      <p class="erreur" id="erreur">Merci de remplir tous les champs marqués d'une *.</p>
+
+      <button type="submit" data-intent="Inscription gratuite"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.4z"/></svg>Je m'inscris gratuitement</button>
+      <p class="note">En appuyant, WhatsApp s'ouvre avec vos réponses déjà écrites : il ne reste qu'à appuyer sur « Envoyer ».</p>
+    </form>
+  </div>
+
+  <div class="carte" id="merci">
+    <h2>Dernière étape</h2>
+    <p>WhatsApp s'est ouvert avec vos réponses. <strong>Appuyez sur « Envoyer » dans WhatsApp</strong> pour finaliser votre inscription.</p>
+    <p class="aide">WhatsApp ne s'est pas ouvert ? Appuyez sur le bouton ci-dessous.</p>
+    <a class="bouton" id="lien-wa" href="#">Ouvrir WhatsApp</a>
+    <a class="lien-adh" href="https://www.rec242.com/adherer">Découvrir les avantages de l'adhésion →</a>
+  </div>
+</main>
+
+<footer>
+  <div>Infos et adhésion : <a href="https://wa.me/242067257950">(+242) 06 725 79 50</a></div>
+  <div><a href="mailto:contact@rec242.com">contact@rec242.com</a> · <a href="https://www.rec242.com">www.rec242.com</a></div>
+  <div class="slogan">REC 242 – Se connecter. Entreprendre. Construire.</div>
+</footer>
+
+<script>
+(function(){
+  var OFFRE = "Inscription gratuite à REC 242";
+  var WA = "242067257950";
+  var Q = [{"id":"nom","type":"text","msg":"Nom et prénom"},{"id":"wa","type":"tel","msg":"WhatsApp"},{"id":"email","type":"email","req":false,"msg":"E-mail"},{"id":"ville","type":"select","msg":"Ville"},{"id":"profil","type":"radio","msg":"Profil"},{"id":"activite","type":"text","msg":"Activité ou projet"},{"id":"attentes","type":"check","req":false,"msg":"Attentes"},{"id":"source","type":"select","req":false,"msg":"A connu REC 242 par"},{"id":"accord","type":"check","msg":"Accepte d'être contacté(e)"}];
+  var f = document.getElementById("form");
+  Q.forEach(function(q){
+    var s = document.getElementById(q.id + "-autre");
+    if (s) document.getElementById(q.id).addEventListener("change", function(e){ s.classList.toggle("cache", e.target.value !== "autre"); });
+  });
+  function lire(q){
+    if (q.type === "radio") { var r = document.querySelector('input[name="'+q.id+'"]:checked'); return r ? r.value : ""; }
+    if (q.type === "check") { return Array.prototype.map.call(document.querySelectorAll('input[name="'+q.id+'"]:checked'), function(c){ return c.value; }).join(", "); }
+    var el = document.getElementById(q.id), v = el.value.trim();
+    if (v === "autre") { var a = document.getElementById(q.id + "-autre"); v = a ? a.value.trim() : ""; }
+    return v;
+  }
+  f.addEventListener("submit", function(e){
+    e.preventDefault();
+    var lignes = [], manque = false;
+    Q.forEach(function(q){
+      var v = lire(q);
+      if (!v && q.req !== false) manque = true;
+      if (v) lignes.push("• " + q.msg + " : " + v);
+    });
+    var err = document.getElementById("erreur");
+    if (manque) { err.style.display = "block"; err.scrollIntoView({behavior:"smooth", block:"center"}); return; }
+    err.style.display = "none";
+    var msg = ["*" + OFFRE.toUpperCase() + "*", ""].concat(lignes, ["", "Envoyé depuis le formulaire d'inscription REC 242"]).join("\n");
+    var url = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
+    document.getElementById("lien-wa").href = url;
+    document.getElementById("bloc-form").style.display = "none";
+    document.getElementById("merci").style.display = "block";
+    window.scrollTo(0,0);
+    window.location.href = url;
+  });
+})();
+</script>
+</body>
+</html>
