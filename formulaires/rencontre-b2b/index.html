@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rencontre B2B REC 242 : inscrivez votre entreprise | Réseau des Entrepreneurs Congolais</title>
+<meta name="description" content="Prochaine rencontre B2B de REC 242 : inscrivez votre entreprise pour rencontrer des clients, des fournisseurs et des partenaires.">
+<meta property="og:title" content="Rencontre B2B REC 242 : inscrivez votre entreprise">
+<meta property="og:description" content="Prochaine rencontre B2B de REC 242 : inscrivez votre entreprise pour rencontrer des clients, des fournisseurs et des partenaires.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--vert:#0f6b2f;--vert-f:#0a4a20;--vert-c:#e9f5ec;--or:#f2b705;--rouge:#d62828;--texte:#1d2b22;--gris:#5c6b61;--bord:#cfe0d4}
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--texte);background:#f4f8f5;line-height:1.5}
+header{background:#fff;border-bottom:4px solid var(--or);padding:12px 16px;text-align:center}
+header img{height:56px;width:auto}
+.hero{background:linear-gradient(135deg,var(--vert-f),var(--vert));color:#fff;padding:26px 18px 30px;text-align:center}
+.badge{display:inline-block;background:var(--or);color:var(--vert-f);font-weight:700;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.hero h1{font-size:1.45rem;line-height:1.25;margin:12px 0 6px;font-weight:800}
+.prix{display:inline-block;margin-top:8px;background:var(--rouge);color:#fff;font-weight:800;font-size:1.35rem;padding:6px 16px;border-radius:10px}
+.hero p{margin:10px auto 0;max-width:560px;opacity:.95;font-size:.95rem}
+main{max-width:640px;margin:0 auto;padding:18px 14px 40px}
+.carte{background:#fff;border:1px solid var(--bord);border-radius:16px;padding:18px;margin-bottom:16px;box-shadow:0 2px 10px rgba(15,107,47,.06)}
+.carte h2{font-size:1.05rem;margin:0 0 10px;color:var(--vert-f)}
+.kit{list-style:none;padding:0;margin:0}
+.kit li{padding:7px 0 7px 30px;position:relative;border-bottom:1px dashed var(--bord);font-size:.95rem}
+.kit li:last-child{border-bottom:0}
+.kit li::before{content:"✓";position:absolute;left:4px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--vert);color:#fff;font-size:.75rem;display:flex;align-items:center;justify-content:center;font-weight:700}
+details{margin-top:12px}
+summary{cursor:pointer;color:var(--vert);font-weight:600;font-size:.9rem}
+details img{width:100%;height:auto;border-radius:10px;margin-top:10px;display:block}
+label.q{display:block;font-weight:600;font-size:.93rem;margin:16px 0 6px}
+label.q .req{color:var(--rouge)}
+.aide{font-size:.8rem;color:var(--gris);margin:-2px 0 6px}
+input[type=text],input[type=tel],input[type=email],input[type=date],select,textarea{width:100%;font:inherit;font-size:1rem;padding:12px;border:1.5px solid var(--bord);border-radius:10px;background:#fff;color:var(--texte)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--vert);box-shadow:0 0 0 3px rgba(15,107,47,.15)}
+textarea{min-height:84px;resize:vertical}
+.choix{display:grid;gap:8px}
+.choix label{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;border:1.5px solid var(--bord);border-radius:10px;font-size:.93rem;cursor:pointer;background:#fff}
+.choix input{margin-top:3px;accent-color:var(--vert);width:18px;height:18px;flex:none}
+.choix label:has(input:checked){border-color:var(--vert);background:var(--vert-c)}
+.cache{display:none}
+.erreur{color:var(--rouge);font-size:.85rem;margin-top:12px;display:none}
+button{width:100%;margin-top:22px;font:inherit;font-weight:700;font-size:1.05rem;color:#fff;background:#1fa855;border:0;border-radius:12px;padding:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px}
+button:active{transform:scale(.99)}
+.note{font-size:.8rem;color:var(--gris);margin-top:10px;text-align:center}
+#merci,#secours{display:none;text-align:center}
+#merci h2,#secours h2{font-size:1.2rem}
+#merci a.bouton,#secours a.bouton{display:block;margin-top:14px;background:#1fa855;color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:12px}
+footer{background:var(--vert-f);color:#fff;text-align:center;padding:20px 14px;font-size:.88rem}
+footer a{color:var(--or);text-decoration:none;font-weight:600}
+footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
+
+.hero .note-hero{font-size:.8rem;opacity:.85;margin-top:10px}
+.carte p{margin:0 0 8px;font-size:.95rem}
+
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.compare div{border:1.5px solid var(--bord);border-radius:12px;padding:12px}
+.compare .ins{border-color:#1fa855;background:var(--vert-c)}
+.compare h3{margin:0 0 4px;font-size:.98rem;color:var(--vert-f)}
+.compare .tag{font-size:.75rem;font-weight:700;color:#fff;background:#1fa855;border-radius:999px;padding:2px 9px;display:inline-block;margin-bottom:6px}
+.compare .adh .tag{background:var(--or);color:var(--vert-f)}
+.compare ul{margin:6px 0 0;padding-left:18px;font-size:.86rem}
+.compare li{margin-bottom:4px}
+a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);font-weight:600;font-size:.92rem}
+@media(max-width:420px){.compare{grid-template-columns:1fr}}
+.carte p{margin:0 0 8px;font-size:.95rem}
+</style>
+</head>
+<body>
+<header><a href="https://www.rec242.com"><img src="/formulaires/img/logo-rec242.webp" alt="REC 242 – Réseau des Entrepreneurs Congolais"></a></header>
+
+<section class="hero">
+  <span class="badge">Rencontre B2B REC 242</span>
+  <h1>Trouvez des clients, des fournisseurs et des partenaires</h1>
+  <span class="prix">INSCRIVEZ VOTRE ENTREPRISE</span>
+  <p>REC 242 organise prochainement une rencontre B2B entre entreprises du réseau. Inscrivez votre entreprise dès maintenant : nous préparons les rendez-vous d'affaires selon ce que vous proposez et ce que vous cherchez.</p>
+  <p class="note-hero">La date, le lieu et les conditions de participation vous seront communiqués par l'équipe REC 242.</p>
+</section>
+
+<main>
+  <div class="carte">
+    <h2>Une rencontre B2B, c'est quoi ?</h2>
+    <ul class="kit">
+      <li>Des rendez-vous d'affaires courts et préparés entre entreprises</li>
+      <li>Rencontrer en une matinée des clients, fournisseurs, distributeurs ou partenaires</li>
+      <li>Présenter vos produits et services, échanger vos contacts</li>
+      <li>Repartir avec des pistes concrètes de collaboration</li>
+    </ul>
+  </div>
+
+  <div class="carte" id="bloc-form">
+    <h2>Inscrire mon entreprise</h2>
+    <p class="aide" style="margin:0">3 minutes suffisent. Vos réponses sont enregistrées directement par l'équipe REC 242.</p>
+    <form id="form" novalidate>
+      <label class="q" for="nom">Nom et prénom <span class="req">*</span></label>
+<input type="text" id="nom" autocomplete="name">
+
+      <label class="q" for="fonction">Votre fonction </label>
+<p class="aide">Facultatif. Par exemple : gérant(e), directeur commercial…</p><input type="text" id="fonction">
+
+      <label class="q" for="entreprise">Nom de l'entreprise <span class="req">*</span></label>
+<input type="text" id="entreprise" autocomplete="organization">
+
+      <label class="q" for="wa">Numéro WhatsApp <span class="req">*</span></label>
+<input type="tel" id="wa" inputmode="tel" placeholder="06 000 00 00" autocomplete="tel">
+
+      <label class="q" for="email">Adresse e-mail </label>
+<p class="aide">Facultatif si vous n'en avez pas.</p><input type="email" id="email" inputmode="email" placeholder="exemple@gmail.com" autocomplete="email">
+
+      <label class="q" for="ville">Ville <span class="req">*</span></label>
+<select id="ville"><option value="">Choisir…</option><option>Brazzaville</option><option>Pointe-Noire</option><option>Dolisie</option><option>Oyo</option><option>Owando</option><option>Nkayi</option><option value="Diaspora (hors du Congo)">Diaspora (hors du Congo)</option><option value="autre">Autre</option></select>
+<input type="text" id="ville-autre" class="cache" placeholder="Précisez" style="margin-top:8px">
+
+      <label class="q" for="secteur">Secteur d'activité <span class="req">*</span></label>
+<select id="secteur"><option value="">Choisir…</option><option>Agriculture</option><option>Élevage</option><option>Pêche / pisciculture</option><option>Agroalimentaire / transformation</option><option>Commerce</option><option>Transport / logistique</option><option>BTP / construction</option><option>Immobilier</option><option>Mode / couture</option><option>Beauté / bien-être</option><option>Restauration / traiteur</option><option>Numérique / informatique</option><option>Éducation / formation</option><option>Santé</option><option>Événementiel</option><option>Import / export</option><option>Services aux entreprises</option><option value="autre">Autre</option></select>
+<input type="text" id="secteur-autre" class="cache" placeholder="Précisez" style="margin-top:8px">
+
+      <label class="q">Votre entreprise est-elle déclarée ? <span class="req">*</span></label>
+<div class="choix"><label><input type="radio" name="statut" value="Oui, entreprise déclarée"> Oui, elle est déclarée</label><label><input type="radio" name="statut" value="Déclaration en cours"> La déclaration est en cours</label><label><input type="radio" name="statut" value="Non, pas encore déclarée"> Non, pas encore</label></div>
+
+      <label class="q">Taille de l'entreprise <span class="req">*</span></label>
+<div class="choix"><label><input type="radio" name="taille" value="Je travaille seul(e)"> Je travaille seul(e)</label><label><input type="radio" name="taille" value="2 à 5 personnes"> 2 à 5 personnes</label><label><input type="radio" name="taille" value="6 à 20 personnes"> 6 à 20 personnes</label><label><input type="radio" name="taille" value="Plus de 20 personnes"> Plus de 20 personnes</label></div>
+
+      <label class="q">Êtes-vous membre de REC 242 ? <span class="req">*</span></label>
+<div class="choix"><label><input type="radio" name="membre" value="Oui, adhérent"> Oui, je suis adhérent</label><label><input type="radio" name="membre" value="Inscrit, pas encore adhérent"> Je suis inscrit, mais pas encore adhérent</label><label><input type="radio" name="membre" value="Ni inscrit ni adhérent"> Ni l'un ni l'autre</label></div>
+
+      <label class="q" for="propose">Ce que vous proposez <span class="req">*</span></label>
+<p class="aide">Vos principaux produits ou services.</p><textarea id="propose"></textarea>
+
+      <label class="q">Ce que vous cherchez <span class="req">*</span></label>
+<p class="aide">Plusieurs choix possibles.</p>
+<div class="choix"><label><input type="checkbox" name="cherche" value="Clients"> Des clients</label><label><input type="checkbox" name="cherche" value="Fournisseurs"> Des fournisseurs</label><label><input type="checkbox" name="cherche" value="Distributeurs ou revendeurs"> Des distributeurs ou revendeurs</label><label><input type="checkbox" name="cherche" value="Partenaires"> Des partenaires</label><label><input type="checkbox" name="cherche" value="Sous-traitants ou prestataires"> Des sous-traitants ou prestataires</label><label><input type="checkbox" name="cherche" value="Financement ou investisseurs"> Un financement ou des investisseurs</label></div>
+
+      <label class="q" for="rencontrer">Quelles entreprises voulez-vous rencontrer ? </label>
+<p class="aide">Facultatif. Par exemple : hôtels et restaurants, grossistes, entreprises du BTP…</p><input type="text" id="rencontrer">
+
+      <label class="q">Comment voulez-vous participer ? <span class="req">*</span></label>
+<div class="choix"><label><input type="radio" name="format" value="Rendez-vous d'affaires"> Rendez-vous d'affaires en face à face</label><label><input type="radio" name="format" value="Stand d'exposition"> Stand pour exposer mes produits</label><label><input type="radio" name="format" value="Rendez-vous et stand"> Les deux</label></div>
+
+      <input type="text" name="_gotcha" id="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+
+      <p class="erreur" id="erreur">Merci de remplir tous les champs marqués d'une *.</p>
+
+      <button type="submit"><span id="txt-btn">Inscrire mon entreprise</span></button>
+      <p class="note">Inscription enregistrée dès que vous appuyez sur le bouton. L'équipe REC 242 vous recontacte.</p>
+    </form>
+  </div>
+
+  <div class="carte" id="merci">
+    <h2>Votre entreprise est inscrite ! 🤝</h2>
+    <p><strong>Merci, votre demande est bien enregistrée.</strong> L'équipe REC 242 vous recontacte pour vous donner la date, le lieu et les conditions de participation à la rencontre B2B.</p>
+    <p class="aide">Une question ? L'équipe vous répond sur WhatsApp.</p>
+    <a class="bouton" href="https://wa.me/242067257950">Écrire à REC 242 sur WhatsApp</a>
+    <a class="lien-adh" href="https://www.rec242.com/adherer">Pas encore membre ? Découvrir l'adhésion →</a>
+  </div>
+
+  <div class="carte" id="secours">
+    <h2>Dernière étape</h2>
+    <p>La connexion n'a pas permis d'enregistrer votre inscription. WhatsApp s'est ouvert avec vos réponses : <strong>appuyez sur « Envoyer » dans WhatsApp</strong> pour finaliser.</p>
+    <a class="bouton" id="lien-wa" href="#">Ouvrir WhatsApp</a>
+  </div>
+</main>
+
+<footer>
+  <div>Infos et adhésion : <a href="https://wa.me/242067257950">(+242) 06 725 79 50</a></div>
+  <div><a href="mailto:contact@rec242.com">contact@rec242.com</a> · <a href="https://www.rec242.com">www.rec242.com</a></div>
+  <div class="slogan">REC 242 – Se connecter. Entreprendre. Construire.</div>
+</footer>
+
+<script>
+(function(){
+  var OFFRE = "Rencontre B2B REC 242 – inscription d'entreprise";
+  var WA = "242067257950";
+  var FORMSPREE = "https://formspree.io/f/mljrnzwq";
+  var Q = [
+    {"id":"nom","type":"text","msg":"Nom et prénom"},
+    {"id":"fonction","type":"text","req":false,"msg":"Fonction"},
+    {"id":"entreprise","type":"text","msg":"Entreprise"},
+    {"id":"wa","type":"tel","msg":"WhatsApp"},
+    {"id":"email","type":"email","req":false,"msg":"E-mail"},
+    {"id":"ville","type":"select","msg":"Ville"},
+    {"id":"secteur","type":"select","msg":"Secteur"},
+    {"id":"statut","type":"radio","msg":"Entreprise déclarée"},
+    {"id":"taille","type":"radio","msg":"Taille"},
+    {"id":"membre","type":"radio","msg":"Membre REC 242"},
+    {"id":"propose","type":"text","msg":"Ce qu'il propose"},
+    {"id":"cherche","type":"check","msg":"Ce qu'il cherche"},
+    {"id":"rencontrer","type":"text","req":false,"msg":"Entreprises à rencontrer"},
+    {"id":"format","type":"radio","msg":"Participation"}
+  ];
+  var f = document.getElementById("form");
+  Q.forEach(function(q){
+    var s = document.getElementById(q.id + "-autre");
+    if (s) document.getElementById(q.id).addEventListener("change", function(e){ s.classList.toggle("cache", e.target.value !== "autre"); });
+  });
+  function lire(q){
+    if (q.type === "radio") { var r = document.querySelector('input[name="'+q.id+'"]:checked'); return r ? r.value : ""; }
+    if (q.type === "check") { return Array.prototype.map.call(document.querySelectorAll('input[name="'+q.id+'"]:checked'), function(c){ return c.value; }).join(", "); }
+    var el = document.getElementById(q.id), v = el.value.trim();
+    if (v === "autre") { var a = document.getElementById(q.id + "-autre"); v = a ? a.value.trim() : ""; }
+    return v;
+  }
+  function afficher(id){
+    document.getElementById("bloc-form").style.display = "none";
+    document.getElementById(id).style.display = "block";
+    window.scrollTo(0,0);
+  }
+  var envoiEnCours = false;
+  f.addEventListener("submit", function(e){
+    e.preventDefault();
+    if (envoiEnCours) return;
+    if (document.getElementById("_gotcha").value) return; // robot
+    var lignes = [], donnees = {}, manque = false;
+    Q.forEach(function(q){
+      var v = lire(q);
+      if (!v && q.req !== false) manque = true;
+      if (v) lignes.push("• " + q.msg + " : " + v);
+      donnees[q.msg] = v;
+    });
+    var err = document.getElementById("erreur");
+    if (manque) { err.style.display = "block"; err.scrollIntoView({behavior:"smooth", block:"center"}); return; }
+    err.style.display = "none";
+
+    var msg = ["*" + OFFRE.toUpperCase() + "*", ""].concat(lignes, ["", "Envoyé depuis le formulaire Rencontre B2B REC 242"]).join("\n");
+    var urlWa = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
+    document.getElementById("lien-wa").href = urlWa;
+
+    var envoi = {
+      "Formulaire": "Rencontre B2B",
+      "Nom et prénom": donnees["Nom et prénom"],
+      "Fonction": donnees["Fonction"],
+      "Entreprise": donnees["Entreprise"],
+      "WhatsApp": donnees["WhatsApp"],
+      "email": donnees["E-mail"],
+      "Ville": donnees["Ville"],
+      "Secteur": donnees["Secteur"],
+      "Entreprise déclarée": donnees["Entreprise déclarée"],
+      "Taille": donnees["Taille"],
+      "Membre REC 242": donnees["Membre REC 242"],
+      "Ce qu'il propose": donnees["Ce qu'il propose"],
+      "Ce qu'il cherche": donnees["Ce qu'il cherche"],
+      "Entreprises à rencontrer": donnees["Entreprises à rencontrer"],
+      "Participation": donnees["Participation"],
+      "Date d'inscription": new Date().toLocaleString("fr-FR", {timeZone:"Africa/Brazzaville"}),
+      "_subject": "Rencontre B2B REC 242 – " + donnees["Entreprise"] + " (" + donnees["Secteur"] + ")"
+    };
+    if (!envoi.email) delete envoi.email;
+
+    envoiEnCours = true;
+    var btn = f.querySelector('button[type="submit"]');
+    btn.disabled = true;
+    document.getElementById("txt-btn").textContent = "Enregistrement…";
+
+    var fini = false;
+    function secours(){
+      if (fini) return; fini = true;
+      afficher("secours");
+      window.location.href = urlWa;
+    }
+    var minuterie = setTimeout(secours, 15000);
+    fetch(FORMSPREE, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(envoi)
+    }).then(function(r){
+      clearTimeout(minuterie);
+      if (fini) return;
+      if (r.ok) { fini = true; afficher("merci"); }
+      else secours();
+    }).catch(function(){ clearTimeout(minuterie); secours(); });
+  });
+})();
+</script>
+</body>
+</html>
