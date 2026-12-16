@@ -67,6 +67,14 @@ footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
 a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);font-weight:600;font-size:.92rem}
 @media(max-width:420px){.compare{grid-template-columns:1fr}}
 .carte p{margin:0 0 8px;font-size:.95rem}
+.depot{border:2px dashed var(--bord);border-radius:12px;padding:14px;text-align:center;background:#fafdfb}
+.depot input[type=file]{width:100%;font:inherit;font-size:.9rem}
+#liste-docs{list-style:none;padding:0;margin:8px 0 0;font-size:.85rem;text-align:left}
+#liste-docs li{padding:4px 0;border-bottom:1px dashed var(--bord)}
+#liste-docs li.trop{color:var(--rouge);font-weight:600;border:0}
+.info-docs{margin-top:14px;padding:12px;border-radius:12px;background:var(--vert-c);font-size:.9rem;text-align:left}
+.info-docs.alerte{background:#fff4d6}
+#merci a.bouton.mail{background:var(--vert)}
 </style>
 </head>
 <body>
@@ -125,6 +133,10 @@ a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);fon
       <label class="q" for="projet">Votre activité ou votre projet en quelques mots <span class="req">*</span></label>
 <textarea id="projet"></textarea>
 
+      <label class="q" for="entreprise">Votre entreprise et ses références </label>
+<p class="aide">Facultatif. Nom de l'entreprise, RCCM, NIU, site web, page Facebook…</p>
+<input type="text" id="entreprise" placeholder="Par exemple : Ets Mabiala, RCCM CG-BZV-…">
+
       <label class="q">De quoi avez-vous besoin ? <span class="req">*</span></label>
 <p class="aide">Plusieurs choix possibles.</p>
 <div class="choix"><label><input type="checkbox" name="besoin" value="Informations sur les opportunités"> Des informations sur les opportunités</label><label><input type="checkbox" name="besoin" value="Rejoindre le réseau"> Rejoindre le réseau (inscription ou adhésion)</label><label><input type="checkbox" name="besoin" value="Accompagnement de projet (formule Diaspora)"> Être accompagné pour mon projet (formule Diaspora)</label><label><input type="checkbox" name="besoin" value="Partenaires, fournisseurs ou prestataires"> Trouver des partenaires, fournisseurs ou prestataires</label><label><input type="checkbox" name="besoin" value="Suivi de travaux ou de chantier"> Faire suivre des travaux ou un chantier</label></div>
@@ -133,7 +145,14 @@ a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);fon
 <div class="choix"><label><input type="radio" name="delai" value="Moins de 3 mois"> Dans moins de 3 mois</label><label><input type="radio" name="delai" value="3 à 6 mois"> Dans 3 à 6 mois</label><label><input type="radio" name="delai" value="Plus de 6 mois"> Dans plus de 6 mois</label><label><input type="radio" name="delai" value="Je ne sais pas encore"> Je ne sais pas encore</label></div>
 
       <label class="q">Comment préférez-vous être contacté(e) ? <span class="req">*</span></label>
-<div class="choix"><label><input type="radio" name="contact" value="WhatsApp"> Par WhatsApp</label><label><input type="radio" name="contact" value="E-mail"> Par e-mail</label><label><input type="radio" name="contact" value="Appel vidéo"> Par appel vidéo</label></div>
+<div class="choix"><label><input type="radio" name="contact" value="WhatsApp (message ou vocal)"> Par WhatsApp (message ou vocal)</label><label><input type="radio" name="contact" value="E-mail"> Par e-mail</label><label><input type="radio" name="contact" value="Appel vidéo"> Par appel vidéo</label></div>
+
+      <label class="q" for="docs">Vos documents </label>
+<p class="aide">Facultatif. Pièce d'identité, documents de votre entreprise (RCCM, NIU, statuts…), présentation de votre projet. PDF, JPG ou PNG, 10 Mo au total.</p>
+<div class="depot">
+  <input type="file" id="docs" multiple accept=".pdf,.jpg,.jpeg,.png,.webp,.heic,application/pdf,image/*">
+  <ul id="liste-docs"></ul>
+</div>
 
       <input type="text" name="_gotcha" id="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
 
@@ -147,6 +166,8 @@ a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);fon
   <div class="carte" id="merci">
     <h2>Merci, c'est bien reçu ! 🌍</h2>
     <p><strong>Votre demande est enregistrée.</strong> L'équipe REC 242 vous recontacte selon le moyen que vous avez choisi.</p>
+    <div class="info-docs" id="info-docs"></div>
+    <a class="bouton mail" id="lien-mail" href="mailto:contact@rec242.com?subject=Diaspora%20REC%20242%20-%20mes%20documents">Envoyer mes documents par mail</a>
     <a class="bouton" href="https://wa.me/242067257950">Écrire à REC 242 sur WhatsApp</a>
     <a class="lien-adh" href="https://www.rec242.com/adherer">Découvrir l'adhésion à REC 242 →</a>
   </div>
@@ -154,6 +175,7 @@ a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);fon
   <div class="carte" id="secours">
     <h2>Dernière étape</h2>
     <p>La connexion n'a pas permis d'enregistrer votre demande. WhatsApp s'est ouvert avec vos réponses : <strong>appuyez sur « Envoyer » dans WhatsApp</strong> pour finaliser.</p>
+    <p>Vos documents peuvent ensuite être envoyés dans la même conversation WhatsApp ou par mail à <a href="mailto:contact@rec242.com">contact@rec242.com</a>.</p>
     <a class="bouton" id="lien-wa" href="#">Ouvrir WhatsApp</a>
   </div>
 </main>
@@ -178,11 +200,22 @@ a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);fon
     {"id":"secteur","type":"select","msg":"Secteur"},
     {"id":"villeprojet","type":"select","msg":"Ville au Congo"},
     {"id":"projet","type":"text","msg":"Projet"},
+    {"id":"entreprise","type":"text","req":false,"msg":"Entreprise et références"},
     {"id":"besoin","type":"check","msg":"Besoins"},
     {"id":"delai","type":"radio","msg":"Démarrage"},
     {"id":"contact","type":"radio","msg":"Contact préféré"}
   ];
   var f = document.getElementById("form");
+  var MAX = 10 * 1024 * 1024;
+  var champDocs = document.getElementById("docs");
+  function fichiers(){ return Array.prototype.slice.call(champDocs.files || []); }
+  function total(){ return fichiers().reduce(function(t,x){ return t + x.size; }, 0); }
+  function mo(n){ return (n/1048576).toFixed(1).replace(".", ",") + " Mo"; }
+  champDocs.addEventListener("change", function(){
+    var ul = document.getElementById("liste-docs"); ul.innerHTML = "";
+    fichiers().forEach(function(x){ var li = document.createElement("li"); li.textContent = "📎 " + x.name + " (" + mo(x.size) + ")"; ul.appendChild(li); });
+    if (total() > MAX) { var li = document.createElement("li"); li.className = "trop"; li.textContent = "Trop lourd (" + mo(total()) + ") : 10 Mo au total. Retirez un fichier ou envoyez-le ensuite par mail."; ul.appendChild(li); }
+  });
   Q.forEach(function(q){
     var s = document.getElementById(q.id + "-autre");
     if (s) document.getElementById(q.id).addEventListener("change", function(e){ s.classList.toggle("cache", e.target.value !== "autre"); });
@@ -212,9 +245,14 @@ a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);fon
       donnees[q.msg] = v;
     });
     var err = document.getElementById("erreur");
+    err.textContent = "Merci de remplir tous les champs marqués d'une *.";
+    if (!manque && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(donnees["E-mail"])) { manque = true; err.textContent = "Votre adresse e-mail ne semble pas correcte. Vérifiez-la (par exemple : nom@gmail.com)."; }
+    if (!manque && total() > MAX) { manque = true; err.textContent = "Vos documents dépassent 10 Mo au total. Retirez un fichier : vous pourrez l'envoyer ensuite par mail."; }
     if (manque) { err.style.display = "block"; err.scrollIntoView({behavior:"smooth", block:"center"}); return; }
     err.style.display = "none";
 
+    var docs = fichiers();
+    if (docs.length) lignes.push("• Documents : " + docs.length + " fichier(s), je les envoie à la suite de ce message");
     var msg = ["*" + OFFRE.toUpperCase() + "*", ""].concat(lignes, ["", "Envoyé depuis le formulaire Diaspora REC 242"]).join("\n");
     var urlWa = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
     document.getElementById("lien-wa").href = urlWa;
@@ -230,6 +268,7 @@ a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);fon
       "Secteur": donnees["Secteur"],
       "Ville au Congo": donnees["Ville au Congo"],
       "Projet": donnees["Projet"],
+      "Entreprise et références": donnees["Entreprise et références"],
       "Besoins": donnees["Besoins"],
       "Démarrage": donnees["Démarrage"],
       "Contact préféré": donnees["Contact préféré"],
@@ -249,16 +288,33 @@ a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);fon
       afficher("secours");
       window.location.href = urlWa;
     }
-    var minuterie = setTimeout(secours, 15000);
-    fetch(FORMSPREE, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "Accept": "application/json" },
-      body: JSON.stringify(envoi)
-    }).then(function(r){
+    var minuterie = setTimeout(secours, docs.length ? 60000 : 15000);
+    function infoDocs(etat){
+      var box = document.getElementById("info-docs");
+      var lien = document.getElementById("lien-mail");
+      lien.href = "mailto:contact@rec242.com?subject=" + encodeURIComponent("Diaspora REC 242 – documents de " + donnees["Nom et prénom"]);
+      if (etat === "ok") { box.textContent = "📎 Vos " + docs.length + " document(s) sont bien joints à votre demande. Pour en ajouter d'autres, écrivez à contact@rec242.com."; lien.textContent = "Envoyer d'autres documents par mail"; }
+      else if (etat === "echec") { box.className = "info-docs alerte"; box.textContent = "⚠️ Vos réponses sont enregistrées, mais vos documents n'ont pas pu être joints. Envoyez-les par mail à contact@rec242.com ou sur WhatsApp au +242 06 725 79 50."; }
+      else { box.textContent = "Vous souhaitez nous transmettre des documents (pièce d'identité, références de votre entreprise) ? Envoyez-les par mail à contact@rec242.com ou sur WhatsApp au +242 06 725 79 50."; }
+    }
+    function envoyerJson(){
+      return fetch(FORMSPREE, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(envoi) });
+    }
+    function envoyerAvecDocs(){
+      var fd = new FormData();
+      Object.keys(envoi).forEach(function(k){ fd.append(k, envoi[k] || ""); });
+      docs.forEach(function(x){ fd.append("Documents", x, x.name); });
+      return fetch(FORMSPREE, { method: "POST", headers: { "Accept": "application/json" }, body: fd });
+    }
+    var premier = docs.length ? envoyerAvecDocs() : envoyerJson();
+    premier.then(function(r){
+      if (r.ok) return docs.length ? "ok" : "aucun";
+      if (!docs.length) throw new Error("refus");
+      return envoyerJson().then(function(r2){ if (r2.ok) return "echec"; throw new Error("refus"); });
+    }).then(function(etat){
       clearTimeout(minuterie);
       if (fini) return;
-      if (r.ok) { fini = true; afficher("merci"); }
-      else secours();
+      fini = true; infoDocs(etat); afficher("merci");
     }).catch(function(){ clearTimeout(minuterie); secours(); });
   });
 })();
