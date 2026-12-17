@@ -95,10 +95,6 @@ footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
       </select>
       <input type="text" id="localite-autre" class="cache" placeholder="Précisez la localité" style="margin-top:8px">
 
-      <label class="q">Quel kit choisissez-vous ? <span class="req">*</span></label>
-      <p class="aide">REC 242 propose 2 kits. La formation et le suivi pendant votre cycle d'élevage sont inclus dans les deux.</p>
-      <div class="choix" id="kit"><label><input type="radio" name="kit" value="Kit hors-sol – 150 000 FCFA"> <span><strong>Kit hors-sol – 150 000 FCFA</strong><br><small>1 fût, 100 alevins de silures, 1 sac d'aliment</small></span></label><label><input type="radio" name="kit" value="Pack de démarrage – 600 000 FCFA" checked> <span><strong>Pack de démarrage – 600 000 FCFA</strong><br><small>2 bacs (5 m³ et 1 m³), 2 000 alevins de silures, 1 épuisette, 2 sacs d'aliments</small></span></label></div>
-
       <label class="q" for="lieu">Lieu d'installation envisagé <span class="req">*</span></label>
       <p class="aide" id="aide-lieu">Quartier, village ou terrain où vous comptez installer les 2 bacs (prévoir un accès à l'eau).</p>
       <input type="text" id="lieu" required>
@@ -159,13 +155,10 @@ footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
   var WA = "242067257950";
   var f = document.getElementById("form");
   var loc = document.getElementById("localite"), locA = document.getElementById("localite-autre");
-  var aideLieu = document.getElementById("aide-lieu");
+  var KIT = "Pack de démarrage – 600 000 FCFA";
   var d = new Date(); var iso = d.toISOString().slice(0,10);
   document.getElementById("jour").min = iso;
   loc.addEventListener("change", function(){ locA.classList.toggle("cache", loc.value !== "autre"); });
-  document.querySelectorAll('input[name=kit]').forEach(function(r){
-    r.addEventListener("change", function(){ if (r.checked) aideLieu.textContent = r.value.indexOf("600") > -1 ? "Quartier, village ou terrain où vous comptez installer les 2 bacs (prévoir un accès à l'eau)." : "Quartier, village ou terrain où vous comptez installer le fût (ex. : dans ma cour, à Mfilou)."; });
-  });
   function radio(n){ var r = document.querySelector('input[name="'+n+'"]:checked'); return r ? r.value : ""; }
   function val(id){ return document.getElementById(id).value.trim(); }
   function dateFr(s){ if(!s) return ""; var p = s.split("-"); return p[2]+"/"+p[1]+"/"+p[0]; }
@@ -174,7 +167,7 @@ footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
     var localite = loc.value === "autre" ? val("localite-autre") : loc.value;
     var data = {
       nom: val("nom"), tel: val("tel"), localite: localite, lieu: val("lieu"),
-      kit: radio("kit"), achat: val("achat"), formation: val("formation"), rencontre: radio("rencontre")
+      kit: KIT, achat: val("achat"), formation: val("formation"), rencontre: radio("rencontre")
     };
     var manque = Object.keys(data).some(function(k){ return !data[k]; });
     var err = document.getElementById("erreur");
