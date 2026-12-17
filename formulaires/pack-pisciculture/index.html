@@ -95,40 +95,43 @@ footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
       </select>
       <input type="text" id="localite-autre" class="cache" placeholder="Précisez la localité" style="margin-top:8px">
 
-      <label class="q" for="lieu">Lieu d'installation envisagé <span class="req">*</span></label>
-      <p class="aide">Quartier, village ou terrain où vous comptez installer les 2 bacs (prévoir un accès à l'eau).</p>
-      <input type="text" id="lieu" required>
+      <label class="q">Quel kit choisissez-vous ? <span class="req">*</span></label>
+      <p class="aide">REC 242 propose 2 kits. La formation et le suivi pendant votre cycle d'élevage sont inclus dans les deux.</p>
+      <div class="choix" id="kit"><label><input type="radio" name="kit" value="Kit hors-sol – 150 000 FCFA"> <span><strong>Kit hors-sol – 150 000 FCFA</strong><br><small>1 fût, 100 alevins de silures, 1 sac d'aliment</small></span></label><label><input type="radio" name="kit" value="Pack de démarrage – 600 000 FCFA" checked> <span><strong>Pack de démarrage – 600 000 FCFA</strong><br><small>2 bacs (5 m³ et 1 m³), 2 000 alevins de silures, 1 épuisette, 2 sacs d'aliments</small></span></label></div>
 
-      <label class="q">Budget actuellement disponible <span class="req">*</span></label>
-      <div class="choix" id="budget"><label><input type="radio" name="budget" value="Moins de 300 000 FCFA"> Moins de 300 000 FCFA</label><label><input type="radio" name="budget" value="De 300 000 à 599 000 FCFA"> De 300 000 à 599 000 FCFA</label><label><input type="radio" name="budget" value="600 000 FCFA ou plus"> 600 000 FCFA ou plus</label></div>
+      <label class="q" for="lieu">Lieu d'installation envisagé <span class="req">*</span></label>
+      <p class="aide" id="aide-lieu">Quartier, village ou terrain où vous comptez installer les 2 bacs (prévoir un accès à l'eau).</p>
+      <input type="text" id="lieu" required>
 
       <label class="q" for="achat">Date prévisionnelle d'achat du kit <span class="req">*</span></label>
       <select id="achat" required>
         <option value="">Choisir…</option>
         <option>Dès que possible</option>
-        <option>Avant le 31 décembre 2026</option>
-        <option>En janvier 2027</option>
+        <option>Avant le 15 janvier 2027</option>
+        <option>Fin janvier 2027</option>
         <option>En février 2027</option>
         <option>En mars 2027</option>
         <option>Plus tard</option>
       </select>
 
-      <label class="q" for="formation">Date souhaitée de formation <span class="req">*</span></label>
-      <p class="aide">La date définitive vous sera confirmée par l'équipe.</p>
-      <input type="date" id="formation" required>
+      <label class="q" for="formation">Période souhaitée pour la formation <span class="req">*</span></label>
+      <p class="aide">La date définitive vous sera confirmée par l'équipe REC 242.</p>
+      <select id="formation" required>
+        <option value="">Choisir…</option>
+        <option>Dès que possible</option>
+        <option>Fin décembre 2026</option>
+        <option>Janvier 2027</option>
+        <option>Février 2027</option>
+        <option>Mars 2027</option>
+        <option>Avril 2027</option>
+        <option>Plus tard</option>
+      </select>
+      <label class="q" for="jour" style="font-weight:500">Un jour précis en tête ? (facultatif)</label>
+      <input type="date" id="jour">
 
-      <label class="q">Avez-vous besoin d'un accompagnement ? <span class="req">*</span></label>
-      <div class="choix" id="accomp">
-        <label><input type="radio" name="accomp" value="Oui"> Oui</label>
-        <label><input type="radio" name="accomp" value="Non"> Non</label>
-      </div>
-      <textarea id="accomp-detail" class="cache" placeholder="Précisez votre besoin : choix du lieu, installation, suivi de l'élevage, autre…" style="margin-top:8px"></textarea>
-
-      <label class="q">Acceptez-vous que REC 242 transmette vos coordonnées à son partenaire, fournisseur du kit ? <span class="req">*</span></label>
-      <div class="choix" id="autor">
-        <label><input type="radio" name="autor" value="Oui"> Oui, j'accepte que mes coordonnées soient transmises au partenaire</label>
-        <label><input type="radio" name="autor" value="Non"> Non, je préfère être contacté uniquement par REC 242</label>
-      </div>
+      <label class="q">Participer à la grande rencontre des entrepreneurs du samedi 23 janvier 2027 <span class="req">*</span></label>
+      <p class="aide">De 10 h à 13 h à Brazzaville, entrée gratuite (le lieu vous sera communiqué). Le formateur en pisciculture y présentera la formation : en quoi elle consiste, où elle aura lieu et tous les détails. Des dates de formation vous y seront proposées. Sur place, vous pourrez vous inscrire, et payer votre kit ou indiquer quand vous comptez le payer.</p>
+      <div class="choix" id="rencontre"><label><input type="radio" name="rencontre" value="Oui, je confirme ma présence"> Oui, je confirme ma présence</label><label><input type="radio" name="rencontre" value="Non, je ne pourrai pas venir"> Non, je ne pourrai pas venir</label></div>
 
       <p class="erreur" id="erreur">Merci de remplir tous les champs marqués d'une *.</p>
 
@@ -153,16 +156,15 @@ footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
 
 <script>
 (function(){
-  var OFFRE = "Pack de démarrage pisciculture (600 000 FCFA)";
   var WA = "242067257950";
   var f = document.getElementById("form");
   var loc = document.getElementById("localite"), locA = document.getElementById("localite-autre");
-  var accD = document.getElementById("accomp-detail");
+  var aideLieu = document.getElementById("aide-lieu");
   var d = new Date(); var iso = d.toISOString().slice(0,10);
-  document.getElementById("formation").min = iso;
+  document.getElementById("jour").min = iso;
   loc.addEventListener("change", function(){ locA.classList.toggle("cache", loc.value !== "autre"); });
-  document.querySelectorAll('input[name=accomp]').forEach(function(r){
-    r.addEventListener("change", function(){ accD.classList.toggle("cache", r.value !== "Oui" || !r.checked); });
+  document.querySelectorAll('input[name=kit]').forEach(function(r){
+    r.addEventListener("change", function(){ if (r.checked) aideLieu.textContent = r.value.indexOf("600") > -1 ? "Quartier, village ou terrain où vous comptez installer les 2 bacs (prévoir un accès à l'eau)." : "Quartier, village ou terrain où vous comptez installer le fût (ex. : dans ma cour, à Mfilou)."; });
   });
   function radio(n){ var r = document.querySelector('input[name="'+n+'"]:checked'); return r ? r.value : ""; }
   function val(id){ return document.getElementById(id).value.trim(); }
@@ -172,26 +174,23 @@ footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
     var localite = loc.value === "autre" ? val("localite-autre") : loc.value;
     var data = {
       nom: val("nom"), tel: val("tel"), localite: localite, lieu: val("lieu"),
-      budget: radio("budget"), achat: val("achat"), formation: val("formation"),
-      accomp: radio("accomp"), autor: radio("autor")
+      kit: radio("kit"), achat: val("achat"), formation: val("formation"), rencontre: radio("rencontre")
     };
     var manque = Object.keys(data).some(function(k){ return !data[k]; });
     var err = document.getElementById("erreur");
     if (manque) { err.style.display = "block"; err.scrollIntoView({behavior:"smooth", block:"center"}); return; }
     err.style.display = "none";
-    var accTxt = data.accomp + (data.accomp === "Oui" && val("accomp-detail") ? " – " + val("accomp-detail") : "");
     var msg = [
-      "*PRÉINSCRIPTION (session d'information) – " + OFFRE + "*",
+      "*PRÉINSCRIPTION (session d'information) – Pisciculture*",
       "",
       "• Nom et prénom : " + data.nom,
       "• Téléphone : " + data.tel,
       "• Localité : " + data.localite,
+      "• Kit choisi : " + data.kit,
       "• Lieu d'installation envisagé : " + data.lieu,
-      "• Budget disponible : " + data.budget,
       "• Date prévisionnelle d'achat du kit : " + data.achat,
-      "• Date souhaitée de formation : " + dateFr(data.formation),
-      "• Besoin d'accompagnement : " + accTxt,
-      "• Transmission des coordonnées au partenaire : " + (data.autor === "Oui" ? "Oui, j'accepte" : "Non"),
+      "• Période souhaitée pour la formation : " + data.formation + (val("jour") ? " (jour souhaité : " + dateFr(val("jour")) + ")" : ""),
+      "• Grande rencontre du 23 janvier 2027 : " + data.rencontre,
       "",
       "Envoyé depuis le formulaire de préinscription REC 242"
     ].join("\n");
