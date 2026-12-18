@@ -137,10 +137,6 @@ a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);fon
       <label class="q">Depuis combien de temps exercez-vous cette activité ? <span class="req">*</span></label>
 <div class="choix"><label><input type="radio" name="anciennete" value="Pas encore démarré"> Pas encore démarré</label><label><input type="radio" name="anciennete" value="Moins d'1 an"> Moins d'1 an</label><label><input type="radio" name="anciennete" value="1 à 3 ans"> 1 à 3 ans</label><label><input type="radio" name="anciennete" value="3 à 5 ans"> 3 à 5 ans</label><label><input type="radio" name="anciennete" value="Plus de 5 ans"> Plus de 5 ans</label></div>
 
-      <label class="q" for="source">Comment avez-vous connu REC 242 ? </label>
-<select id="source"><option value="">Choisir… (facultatif)</option><option>TikTok</option><option>Facebook</option><option>WhatsApp</option><option>LinkedIn</option><option>Par un proche ou un membre</option><option>À la télévision ou dans la presse</option><option>Lors d'un événement</option><option value="autre">Autre</option></select>
-<input type="text" id="source-autre" class="cache" placeholder="Précisez" style="margin-top:8px">
-
       <input type="text" name="_gotcha" id="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
 
       <p class="erreur" id="erreur">Merci de remplir tous les champs marqués d'une *.</p>
@@ -184,8 +180,7 @@ a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);fon
     {"id":"profil","type":"radio","msg":"Profil"},
     {"id":"activite","type":"text","msg":"Activité ou projet"},
     {"id":"secteur","type":"select","msg":"Secteur"},
-    {"id":"anciennete","type":"radio","msg":"Ancienneté"},
-    {"id":"source","type":"select","req":false,"msg":"A connu REC 242 par"}
+    {"id":"anciennete","type":"radio","msg":"Ancienneté"}
   ];
   var f = document.getElementById("form");
   Q.forEach(function(q){
