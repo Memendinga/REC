@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donnez de la visibilité à votre entreprise – 23 janvier 2027 | REC 242</title>
+<meta name="description" content="Grande rencontre des entrepreneurs de REC 242, 23 janvier 2027 : choisissez vos options de visibilité et voyez le total en direct.">
+<meta property="og:title" content="Donnez de la visibilité à votre entreprise – REC 242">
+<meta property="og:description" content="Grande rencontre des entrepreneurs de REC 242, 23 janvier 2027 : choisissez vos options de visibilité et voyez le total en direct.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--vert:#0f6b2f;--vert-f:#0a4a20;--vert-c:#e9f5ec;--or:#f2b705;--rouge:#d62828;--texte:#1d2b22;--gris:#5c6b61;--bord:#cfe0d4}
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--texte);background:#f4f8f5;line-height:1.5}
+header{background:#fff;border-bottom:4px solid var(--or);padding:12px 16px;text-align:center}
+header img{height:56px;width:auto}
+.hero{background:linear-gradient(135deg,var(--vert-f),var(--vert));color:#fff;padding:26px 18px 30px;text-align:center}
+.badge{display:inline-block;background:var(--or);color:var(--vert-f);font-weight:700;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.hero h1{font-size:1.45rem;line-height:1.25;margin:12px 0 6px;font-weight:800}
+.prix{display:inline-block;margin-top:8px;background:var(--rouge);color:#fff;font-weight:800;font-size:1.35rem;padding:6px 16px;border-radius:10px}
+.hero p{margin:10px auto 0;max-width:560px;opacity:.95;font-size:.95rem}
+main{max-width:640px;margin:0 auto;padding:18px 14px 40px}
+.carte{background:#fff;border:1px solid var(--bord);border-radius:16px;padding:18px;margin-bottom:16px;box-shadow:0 2px 10px rgba(15,107,47,.06)}
+.carte h2{font-size:1.05rem;margin:0 0 10px;color:var(--vert-f)}
+.kit{list-style:none;padding:0;margin:0}
+.kit li{padding:7px 0 7px 30px;position:relative;border-bottom:1px dashed var(--bord);font-size:.95rem}
+.kit li:last-child{border-bottom:0}
+.kit li::before{content:"✓";position:absolute;left:4px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--vert);color:#fff;font-size:.75rem;display:flex;align-items:center;justify-content:center;font-weight:700}
+details{margin-top:12px}
+summary{cursor:pointer;color:var(--vert);font-weight:600;font-size:.9rem}
+details img{width:100%;height:auto;border-radius:10px;margin-top:10px;display:block}
+label.q{display:block;font-weight:600;font-size:.93rem;margin:16px 0 6px}
+label.q .req{color:var(--rouge)}
+.aide{font-size:.8rem;color:var(--gris);margin:-2px 0 6px}
+input[type=text],input[type=tel],input[type=email],input[type=date],select,textarea{width:100%;font:inherit;font-size:1rem;padding:12px;border:1.5px solid var(--bord);border-radius:10px;background:#fff;color:var(--texte)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--vert);box-shadow:0 0 0 3px rgba(15,107,47,.15)}
+textarea{min-height:84px;resize:vertical}
+.choix{display:grid;gap:8px}
+.choix label{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;border:1.5px solid var(--bord);border-radius:10px;font-size:.93rem;cursor:pointer;background:#fff}
+.choix input{margin-top:3px;accent-color:var(--vert);width:18px;height:18px;flex:none}
+.choix label:has(input:checked){border-color:var(--vert);background:var(--vert-c)}
+.cache{display:none}
+.erreur{color:var(--rouge);font-size:.85rem;margin-top:12px;display:none}
+button{width:100%;margin-top:22px;font:inherit;font-weight:700;font-size:1.05rem;color:#fff;background:#1fa855;border:0;border-radius:12px;padding:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px}
+button:active{transform:scale(.99)}
+.note{font-size:.8rem;color:var(--gris);margin-top:10px;text-align:center}
+#merci,#secours{display:none;text-align:center}
+#merci h2,#secours h2{font-size:1.2rem}
+#merci a.bouton,#secours a.bouton{display:block;margin-top:14px;background:#1fa855;color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:12px}
+footer{background:var(--vert-f);color:#fff;text-align:center;padding:20px 14px;font-size:.88rem}
+footer a{color:var(--or);text-decoration:none;font-weight:600}
+footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
+
+.hero .note-hero{font-size:.8rem;opacity:.85;margin-top:10px}
+.carte p{margin:0 0 8px;font-size:.95rem}
+
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.compare div{border:1.5px solid var(--bord);border-radius:12px;padding:12px}
+.compare .ins{border-color:#1fa855;background:var(--vert-c)}
+.compare h3{margin:0 0 4px;font-size:.98rem;color:var(--vert-f)}
+.compare .tag{font-size:.75rem;font-weight:700;color:#fff;background:#1fa855;border-radius:999px;padding:2px 9px;display:inline-block;margin-bottom:6px}
+.compare .adh .tag{background:var(--or);color:var(--vert-f)}
+.compare ul{margin:6px 0 0;padding-left:18px;font-size:.86rem}
+.compare li{margin-bottom:4px}
+a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);font-weight:600;font-size:.92rem}
+@media(max-width:420px){.compare{grid-template-columns:1fr}}
+.carte p{margin:0 0 8px;font-size:.95rem}
+
+.carte p.groupe{font-weight:700;font-size:.85rem;color:var(--vert-f);margin:18px 0 8px}
+.choix label .n{flex:1}.choix label b{white-space:nowrap;color:var(--vert-f)}
+.affiche{background:#fff}.affiche img{display:block;width:100%;max-width:640px;height:auto;margin:0 auto}
+.total{position:sticky;bottom:10px;z-index:5;margin-top:14px;background:var(--vert-f);color:#fff;border-radius:14px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;box-shadow:0 6px 18px rgba(10,74,32,.35)}
+.total small{display:block;font-size:.8rem;opacity:.9}.total strong{font-size:1.35rem;color:var(--or);white-space:nowrap}
+</style>
+</head>
+<body>
+<header><a href="https://www.rec242.com"><img src="/formulaires/img/logo-rec242.webp" alt="REC 242 – Réseau des Entrepreneurs Congolais"></a></header>
+
+<div class="affiche"><img src="/formulaires/img/affiche-visibilite-23-janvier.jpg" width="1023" height="1080" alt="Affiche REC 242 : donnez de la visibilité à votre entreprise, 23 janvier 2027, 10 h – 13 h, Brazzaville"></div>
+<section class="hero">
+  <span class="badge">Grande rencontre des entrepreneurs</span>
+  <h1>Donnez de la visibilité à votre entreprise !</h1>
+  <span class="prix">Dès 20 000 FCFA</span>
+  <p>Samedi 23 janvier 2027, de 10 h à 13 h, à Brazzaville. Choisissez vos options : le total se calcule tout seul.</p>
+  <p class="note-hero">Réservations jusqu'au 20 janvier 2027. Emplacements limités : premier payé, premier servi.</p>
+</section>
+
+<main>
+  <div class="carte" id="bloc-form">
+    <h2>Réserver mes options</h2>
+    <p class="aide" style="margin:0">7 questions, 2 minutes.</p>
+    <form id="form" novalidate>
+      <label class="q" for="nom">1. Nom et prénom <span class="req">*</span></label><input type="text" id="nom" autocomplete="name">
+      <label class="q" for="wa">2. Téléphone / WhatsApp <span class="req">*</span></label><input type="tel" id="wa" inputmode="tel" placeholder="06 000 00 00" autocomplete="tel">
+      <label class="q" for="entreprise">3. Nom de l'entreprise <span class="req">*</span></label><input type="text" id="entreprise" autocomplete="organization">
+      <label class="q" for="activite">4. Votre activité <span class="req">*</span></label><p class="aide">Par exemple : vente de vêtements, restauration, imprimerie…</p><input type="text" id="activite">
+      <label class="q">5. Quelles options choisissez-vous ? <span class="req">*</span></label><p class="aide">Cochez une ou plusieurs options. Le total change à chaque case cochée ou décochée.</p>
+      <p class="groupe">Petits budgets</p><div class="choix"><label><input type="checkbox" name="options" value="Mention sur les réseaux sociaux" data-prix="20000"><span class="n">Mention sur les réseaux sociaux</span><b>20 000 F</b></label><label><input type="checkbox" name="options" value="Logo sur les visuels de l'événement" data-prix="30000"><span class="n">Logo sur les visuels de l'événement</span><b>30 000 F</b></label><label><input type="checkbox" name="options" value="Logo + mention sur tous les réseaux" data-prix="50000"><span class="n">Logo + mention sur tous les réseaux</span><b>50 000 F</b></label><label><input type="checkbox" name="options" value="Mon kakémono dans la salle (fourni par moi)" data-prix="50000"><span class="n">Mon kakémono dans la salle (fourni par moi)</span><b>50 000 F</b></label><label><input type="checkbox" name="options" value="Présenter et vendre mes produits sur place" data-prix="75000"><span class="n">Présenter et vendre mes produits sur place</span><b>75 000 F</b></label></div>
+<p class="groupe">Budgets moyens</p><div class="choix"><label><input type="checkbox" name="options" value="Un stand dans l'espace extérieur" data-prix="100000"><span class="n">Un stand dans l'espace extérieur</span><b>100 000 F</b></label><label><input type="checkbox" name="options" value="Des visuels dédiés sur tous les réseaux" data-prix="100000"><span class="n">Des visuels dédiés sur tous les réseaux</span><b>100 000 F</b></label><label><input type="checkbox" name="options" value="Un stand près de l'entrée" data-prix="150000"><span class="n">Un stand près de l'entrée</span><b>150 000 F</b></label><label><input type="checkbox" name="options" value="Une mise en avant pendant le direct Facebook et TikTok" data-prix="150000"><span class="n">Une mise en avant pendant le direct Facebook et TikTok</span><b>150 000 F</b></label></div>
+<p class="groupe">Grande visibilité</p><div class="choix"><label><input type="checkbox" name="options" value="Mon logo sur tous les supports" data-prix="300000"><span class="n">Mon logo sur tous les supports</span><b>300 000 F</b></label><label><input type="checkbox" name="options" value="Un stand + mon kakémono devant la scène (fourni par moi)" data-prix="300000"><span class="n">Un stand + mon kakémono devant la scène (fourni par moi)</span><b>300 000 F</b></label></div>
+<p class="groupe">Flyers et goodies</p><div class="choix"><label><input type="checkbox" name="options" value="Flyers ou goodies à ma marque" data-prix="0"><span class="n">Flyers ou goodies à ma marque</span><b>Sur demande</b></label></div>
+
+      <div class="total" aria-live="polite"><span><span id="nb">Aucune option</span><small id="plus"></small></span><strong id="total">0 FCFA</strong></div>
+      <label class="q">6. Vous êtes… <span class="req">*</span></label>
+<div class="choix"><label><input type="radio" name="membre" value="Adhérent REC 242"> Adhérent de REC 242</label><label><input type="radio" name="membre" value="Inscrit, pas encore adhérent"> Inscrit, pas encore adhérent</label><label><input type="radio" name="membre" value="Découvre REC 242"> Je découvre REC 242</label></div>
+      <label class="q" for="demande">7. Une question ou une demande particulière ?</label><p class="aide">Facultatif.</p><textarea id="demande"></textarea>
+      <input type="text" name="_gotcha" id="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+      <p class="erreur" id="erreur">Merci de remplir tous les champs marqués d'une * et de cocher au moins une option.</p>
+      <button type="submit"><span id="txt-btn">Envoyer ma réservation</span></button>
+      <p class="note"><strong>Le paiement est déjà ouvert :</strong> réglez dès maintenant par MTN Mobile Money au (+242) 06 725 79 50, ou sur convention avec REC 242. Au plaisir de vous accueillir le 23 janvier !</p>
+    </form>
+  </div>
+
+  <div class="carte" id="merci">
+    <h2>Votre demande est enregistrée ! ✅</h2>
+    <p>Total de vos options : <strong id="recap"></strong></p>
+    <p>Vous pouvez régler dès maintenant par MTN Mobile Money au <strong>(+242) 06 725 79 50</strong>, puis nous envoyer la capture du paiement sur WhatsApp, ou choisir un règlement sur convention avec REC 242. Au plaisir de vous accueillir le 23 janvier !</p>
+    <a class="bouton" href="https://wa.me/242067257950">Écrire à REC 242 sur WhatsApp</a>
+  </div>
+
+  <div class="carte" id="secours">
+    <h2>Dernière étape</h2>
+    <p>La connexion n'a pas permis d'enregistrer votre demande. WhatsApp s'est ouvert avec vos réponses : <strong>appuyez sur « Envoyer » dans WhatsApp</strong> pour finaliser.</p>
+    <a class="bouton" id="lien-wa" href="#">Ouvrir WhatsApp</a>
+  </div>
+</main>
+
+<footer>
+  <div>Infos et adhésion : <a href="https://wa.me/242067257950">(+242) 06 725 79 50</a></div>
+  <div><a href="mailto:contact@rec242.com">contact@rec242.com</a> · <a href="https://www.rec242.com">www.rec242.com</a></div>
+  <div class="slogan">REC 242 – Se connecter. Entreprendre. Construire.</div>
+</footer>
+
+<script>
+(function(){
+  var OFFRE = "Visibilité 23 janvier 2027 – réservation";
+  var WA = "242067257950";
+  var FORMSPREE = "https://formspree.io/f/mljrnzwq";
+  var Q = [
+    {"id":"nom","type":"text","msg":"Nom et prénom"},
+    {"id":"wa","type":"tel","msg":"WhatsApp"},
+    {"id":"entreprise","type":"text","msg":"Entreprise"},
+    {"id":"activite","type":"text","msg":"Activité"},
+    {"id":"options","type":"check","msg":"Options"},
+    {"id":"membre","type":"radio","msg":"Situation"},
+    {"id":"demande","type":"text","req":false,"msg":"Demande particulière"}
+  ];
+  function fcfa(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " FCFA"; }
+  function calcul(){
+    var s = 0, n = 0, dem = false;
+    document.querySelectorAll('input[name="options"]:checked').forEach(function(c){ var p = +c.dataset.prix; s += p; n++; if (!p) dem = true; });
+    document.getElementById("nb").textContent = n ? n + (n > 1 ? " options choisies" : " option choisie") : "Aucune option";
+    document.getElementById("plus").textContent = dem ? "+ flyers ou goodies : prix sur demande" : "";
+    document.getElementById("total").textContent = fcfa(s);
+    return fcfa(s) + (dem ? " + flyers ou goodies (prix sur demande)" : "");
+  }
+  document.querySelectorAll('input[name="options"]').forEach(function(c){ c.addEventListener("change", calcul); });
+  window.addEventListener("pageshow", calcul);
+  document.getElementById("form").addEventListener("input", function(){ document.getElementById("erreur").style.display = "none"; });
+  var f = document.getElementById("form");
+  Q.forEach(function(q){
+    var s = document.getElementById(q.id + "-autre");
+    if (s) document.getElementById(q.id).addEventListener("change", function(e){ s.classList.toggle("cache", e.target.value !== "autre"); });
+  });
+  function lire(q){
+    if (q.type === "radio") { var r = document.querySelector('input[name="'+q.id+'"]:checked'); return r ? r.value : ""; }
+    if (q.type === "check") { return Array.prototype.map.call(document.querySelectorAll('input[name="'+q.id+'"]:checked'), function(c){ return c.value + (+c.dataset.prix ? " (" + fcfa(+c.dataset.prix) + ")" : " (prix sur demande)"); }).join(", "); }
+    var el = document.getElementById(q.id), v = el.value.trim();
+    if (v === "autre") { var a = document.getElementById(q.id + "-autre"); v = a ? a.value.trim() : ""; }
+    return v;
+  }
+  function afficher(id){
+    document.getElementById("bloc-form").style.display = "none";
+    document.getElementById(id).style.display = "block";
+    window.scrollTo(0,0);
+  }
+  var envoiEnCours = false;
+  f.addEventListener("submit", function(e){
+    e.preventDefault();
+    if (envoiEnCours) return;
+    if (document.getElementById("_gotcha").value) return; // robot
+    var lignes = [], donnees = {}, manque = false;
+    Q.forEach(function(q){
+      var v = lire(q);
+      if (!v && q.req !== false) manque = true;
+      if (v) lignes.push("• " + q.msg + " : " + v);
+      donnees[q.msg] = v;
+    });
+    var err = document.getElementById("erreur");
+    if (manque) { err.style.display = "block"; err.scrollIntoView({behavior:"smooth", block:"center"}); return; }
+    err.style.display = "none";
+    var total = calcul();
+    lignes.push("• *TOTAL : " + total + "*");
+    document.getElementById("recap").textContent = total;
+
+    var msg = ["*" + OFFRE.toUpperCase() + "*", ""].concat(lignes, ["", "Envoyé depuis le formulaire Visibilité REC 242"]).join("\n");
+    var urlWa = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
+    document.getElementById("lien-wa").href = urlWa;
+
+    var envoi = {
+      "Formulaire": "Visibilité 23 janvier",
+      "Nom et prénom": donnees["Nom et prénom"],
+      "WhatsApp": donnees["WhatsApp"],
+      "Entreprise": donnees["Entreprise"],
+      "Activité": donnees["Activité"],
+      "Options": donnees["Options"],
+      "Total": total,
+      "Situation": donnees["Situation"],
+      "Demande particulière": donnees["Demande particulière"],
+      "Date de la demande": new Date().toLocaleString("fr-FR", {timeZone:"Africa/Brazzaville"}),
+      "_subject": "Visibilité 23 janvier – " + donnees["Entreprise"] + " – " + total
+    };
+
+    envoiEnCours = true;
+    var btn = f.querySelector('button[type="submit"]');
+    btn.disabled = true;
+    document.getElementById("txt-btn").textContent = "Enregistrement…";
+
+    var fini = false;
+    function secours(){
+      if (fini) return; fini = true;
+      afficher("secours");
+      window.location.href = urlWa;
+    }
+    var minuterie = setTimeout(secours, 15000);
+    fetch(FORMSPREE, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(envoi)
+    }).then(function(r){
+      clearTimeout(minuterie);
+      if (fini) return;
+      if (r.ok) { fini = true; afficher("merci"); }
+      else secours();
+    }).catch(function(){ clearTimeout(minuterie); secours(); });
+  });
+})();
+</script>
+</body>
+</html>
