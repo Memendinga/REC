@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sponsoring – Grande rencontre du 23 janvier 2027 | REC 242</title>
+<meta name="description" content="Choisissez votre pack ou vos options et préparez votre contrat de partenariat avec REC 242.">
+<meta property="og:title" content="Sponsoring – Grande rencontre REC 242 du 23 janvier 2027"><meta property="og:description" content="Choisissez votre pack ou vos options : votre contrat se prépare tout seul.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--vert:#0f6b2f;--vert-f:#0a4a20;--vert-c:#e9f5ec;--or:#f2b705;--rouge:#d62828;--texte:#1d2b22;--gris:#5c6b61;--bord:#cfe0d4}
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--texte);background:#f4f8f5;line-height:1.5}
+header{background:#fff;border-bottom:4px solid var(--or);padding:12px 16px;text-align:center}
+header img{height:56px;width:auto}
+.hero{background:linear-gradient(135deg,var(--vert-f),var(--vert));color:#fff;padding:26px 18px 30px;text-align:center}
+.badge{display:inline-block;background:var(--or);color:var(--vert-f);font-weight:700;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.hero h1{font-size:1.45rem;line-height:1.25;margin:12px 0 6px;font-weight:800}
+.prix{display:inline-block;margin-top:8px;background:var(--rouge);color:#fff;font-weight:800;font-size:1.35rem;padding:6px 16px;border-radius:10px}
+.hero p{margin:10px auto 0;max-width:560px;opacity:.95;font-size:.95rem}
+main{max-width:640px;margin:0 auto;padding:18px 14px 40px}
+.carte{background:#fff;border:1px solid var(--bord);border-radius:16px;padding:18px;margin-bottom:16px;box-shadow:0 2px 10px rgba(15,107,47,.06)}
+.carte h2{font-size:1.05rem;margin:0 0 10px;color:var(--vert-f)}
+.kit{list-style:none;padding:0;margin:0}
+.kit li{padding:7px 0 7px 30px;position:relative;border-bottom:1px dashed var(--bord);font-size:.95rem}
+.kit li:last-child{border-bottom:0}
+.kit li::before{content:"✓";position:absolute;left:4px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--vert);color:#fff;font-size:.75rem;display:flex;align-items:center;justify-content:center;font-weight:700}
+details{margin-top:12px}
+summary{cursor:pointer;color:var(--vert);font-weight:600;font-size:.9rem}
+details img{width:100%;height:auto;border-radius:10px;margin-top:10px;display:block}
+label.q{display:block;font-weight:600;font-size:.93rem;margin:16px 0 6px}
+label.q .req{color:var(--rouge)}
+.aide{font-size:.8rem;color:var(--gris);margin:-2px 0 6px}
+input[type=text],input[type=tel],input[type=email],input[type=date],select,textarea{width:100%;font:inherit;font-size:1rem;padding:12px;border:1.5px solid var(--bord);border-radius:10px;background:#fff;color:var(--texte)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--vert);box-shadow:0 0 0 3px rgba(15,107,47,.15)}
+textarea{min-height:84px;resize:vertical}
+.choix{display:grid;gap:8px}
+.choix label{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;border:1.5px solid var(--bord);border-radius:10px;font-size:.93rem;cursor:pointer;background:#fff}
+.choix input{margin-top:3px;accent-color:var(--vert);width:18px;height:18px;flex:none}
+.choix label:has(input:checked){border-color:var(--vert);background:var(--vert-c)}
+.cache{display:none}
+.erreur{color:var(--rouge);font-size:.85rem;margin-top:12px;display:none}
+button{width:100%;margin-top:22px;font:inherit;font-weight:700;font-size:1.05rem;color:#fff;background:#1fa855;border:0;border-radius:12px;padding:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px}
+button:active{transform:scale(.99)}
+.note{font-size:.8rem;color:var(--gris);margin-top:10px;text-align:center}
+#merci,#secours{display:none;text-align:center}
+#merci h2,#secours h2{font-size:1.2rem}
+#merci a.bouton,#secours a.bouton{display:block;margin-top:14px;background:#1fa855;color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:12px}
+footer{background:var(--vert-f);color:#fff;text-align:center;padding:20px 14px;font-size:.88rem}
+footer a{color:var(--or);text-decoration:none;font-weight:600}
+footer .slogan{font-style:italic;opacity:.9;margin-top:8px}
+
+.hero .note-hero{font-size:.8rem;opacity:.85;margin-top:10px}
+.carte p{margin:0 0 8px;font-size:.95rem}
+
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.compare div{border:1.5px solid var(--bord);border-radius:12px;padding:12px}
+.compare .ins{border-color:#1fa855;background:var(--vert-c)}
+.compare h3{margin:0 0 4px;font-size:.98rem;color:var(--vert-f)}
+.compare .tag{font-size:.75rem;font-weight:700;color:#fff;background:#1fa855;border-radius:999px;padding:2px 9px;display:inline-block;margin-bottom:6px}
+.compare .adh .tag{background:var(--or);color:var(--vert-f)}
+.compare ul{margin:6px 0 0;padding-left:18px;font-size:.86rem}
+.compare li{margin-bottom:4px}
+a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);font-weight:600;font-size:.92rem}
+@media(max-width:420px){.compare{grid-template-columns:1fr}}
+.carte p{margin:0 0 8px;font-size:.95rem}
+
+.carte p.groupe{font-weight:700;font-size:.85rem;color:var(--vert-f);margin:18px 0 8px}
+.choix label .n{flex:1}.choix label b{white-space:nowrap;color:var(--vert-f)}
+.affiche{background:#fff}.affiche img{display:block;width:100%;max-width:640px;height:auto;margin:0 auto}
+.total{position:sticky;bottom:10px;z-index:5;margin-top:14px;background:var(--vert-f);color:#fff;border-radius:14px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;box-shadow:0 6px 18px rgba(10,74,32,.35)}
+.total small{display:block;font-size:.8rem;opacity:.9}.total strong{font-size:1.35rem;color:var(--or);white-space:nowrap}
+.choix label.inclus{opacity:.55;background:#f1f3f1}.sec{font-size:1.1rem;color:var(--vert-f);margin:28px 0 0;border-top:1px solid var(--bord);padding-top:20px}.sec:first-of-type{border:0;padding-top:0;margin-top:10px}.det{display:block;font-size:.82rem;color:var(--gris);margin-top:2px}[hidden]{display:none!important}a.sec-b{display:block;margin-top:10px;border:2px solid #0a4a20;color:#0a4a20;text-decoration:none;font-weight:700;padding:12px;border-radius:12px}#merci{text-align:left}#merci ol{padding-left:20px;font-size:.95rem}#merci li{margin-bottom:8px}#merci a{text-align:center}#merci h2{text-align:center}.choix label a{color:var(--vert);font-weight:600}</style></head><body>
+<header><a href="https://www.rec242.com"><img src="/formulaires/img/logo-rec242.webp" alt="REC 242 – Réseau des Entrepreneurs Congolais"></a></header>
+<section class="hero"><span class="badge">Grande rencontre des entrepreneurs</span><h1>Mon contrat de partenariat</h1>
+<p>Samedi 23 janvier 2027, de 10 h à 13 h, à Brazzaville. Remplissez ce formulaire : votre contrat se prépare avec vos réponses.</p>
+<p class="note-hero">Réservations jusqu'au 20 janvier 2027. Emplacements limités : premier payé, premier servi.</p></section>
+<main>
+<div class="carte" id="clos" hidden><h2>Les réservations sont closes</h2><p>Écrivez-nous sur WhatsApp au (+242) 06 725 79 50 pour nos prochains événements.</p></div>
+<div class="carte" id="bloc-form"><form id="form" novalidate>
+<h2 class="sec">1. Mon entreprise</h2>
+<label class="q" for="entreprise">Nom de l'entreprise <span class=req>*</span></label><input type="text" id="entreprise" placeholder="" maxlength="90" autocomplete="organization"><label class="q" for="representant">Représentée par (nom et prénom) <span class=req>*</span></label><input type="text" id="representant" placeholder="" maxlength="60" autocomplete="name"><label class="q" for="fonction">Fonction <span class=req>*</span></label><input type="text" id="fonction" placeholder="Gérant, directrice…" maxlength="40"><label class="q" for="siege">Siège social <span class=req>*</span></label><input type="text" id="siege" placeholder="Adresse, ville" maxlength="70"><label class="q" for="activite">Activité <span class=req>*</span></label><input type="text" id="activite" placeholder="Restauration, imprimerie, vente…" maxlength="90"><label class="q" for="rccm">RCCM n°</label><input type="text" id="rccm" placeholder="Facultatif si vous n'en avez pas" maxlength="40"><label class="q" for="tel">Téléphone / WhatsApp <span class=req>*</span></label><input type="tel" id="tel" placeholder="06 000 00 00" maxlength="25" autocomplete="tel"><label class="q" for="email">E-mail <span class=req>*</span></label><input type="email" id="email" placeholder="" maxlength="70" autocomplete="email">
+<h2 class="sec">2. Mon pack</h2><p class="aide" style="margin-top:6px">Chaque pack comprend aussi un remerciement au micro, une publication dans la communauté WhatsApp et votre logo sur la page Partenaires pendant 3 mois.</p><div class="choix"><label><input type="radio" name="pack" value="Pack Visibilité" data-k="visibilite" data-prix="100000"><span class="n">Pack Visibilité<span class="det">Mon kakémono dans la salle, mon logo sur les visuels de l'événement et une mention sur tous nos réseaux.</span></span><b>100 000 F</b></label><label><input type="radio" name="pack" value="Pack Exposant" data-k="exposant" data-prix="250000"><span class="n">Pack Exposant<span class="det">Un stand extérieur (table et 2 chaises) avec vente sur place, mon kakémono dans la salle, mon logo et une mention sur tous nos réseaux, mes flyers distribués.</span></span><b>250 000 F</b></label><label><input type="radio" name="pack" value="Pack Premium" data-k="premium" data-prix="500000"><span class="n">Pack Premium<span class="det">Un stand près de l'entrée (table et 2 chaises) avec vente sur place, des visuels dédiés sur nos réseaux, mon logo sur tous nos supports et le mur photo, mon kakémono et mes flyers distribués.</span></span><b>500 000 F</b></label><label><input type="radio" name="pack" value="Aucun pack" data-k="aucun" data-prix="0"><span class="n">Aucun pack, options seulement</span></label></div>
+<h2 class="sec">3. Mes options à la carte</h2><p class="aide" style="margin-top:6px">Facultatif avec un pack. Les options déjà comprises dans votre pack ne peuvent pas être cochées.</p><p class="groupe">Se faire voir</p><div class="choix"><label><input type="checkbox" name="options" data-i="0" value="Logo + mention sur tous nos réseaux" data-prix="50000"><span class="n">Logo + mention sur tous nos réseaux</span><b>50 000 F</b></label><label><input type="checkbox" name="options" data-i="1" value="Son kakémono dans la salle (fourni par le partenaire)" data-prix="50000"><span class="n">Mon kakémono dans la salle (fourni par moi)</span><b>50 000 F</b></label><label><input type="checkbox" name="options" data-i="2" value="Distribution de ses flyers ou goodies (fournis par le partenaire)" data-prix="75000"><span class="n">Distribution de mes flyers ou goodies (fournis par moi)</span><b>75 000 F</b></label><label><input type="checkbox" name="options" data-i="3" value="Des visuels dédiés sur tous nos réseaux" data-prix="100000"><span class="n">Des visuels dédiés sur tous nos réseaux</span><b>100 000 F</b></label><label><input type="checkbox" name="options" data-i="4" value="Une mise en avant pendant le direct Facebook et TikTok" data-prix="150000"><span class="n">Une mise en avant pendant le direct Facebook et TikTok</span><b>150 000 F</b></label></div><p class="groupe">Tenir un stand</p><div class="choix"><label><input type="checkbox" name="options" data-i="5" value="Un stand dans l'espace extérieur (table et 2 chaises), avec vente sur place" data-prix="100000"><span class="n">Un stand dans l'espace extérieur (table et 2 chaises), avec vente sur place</span><b>100 000 F</b></label><label><input type="checkbox" name="options" data-i="6" value="Un stand près de l'entrée (table et 2 chaises), avec vente sur place" data-prix="150000"><span class="n">Un stand près de l'entrée (table et 2 chaises), avec vente sur place</span><b>150 000 F</b></label><label><input type="checkbox" name="options" data-i="7" value="Un stand (table et 2 chaises) + son kakémono devant la scène (kakémono fourni par le partenaire)" data-prix="300000"><span class="n">Un stand (table et 2 chaises) + mon kakémono devant la scène (kakémono fourni par moi)</span><b>300 000 F</b></label></div><p class="groupe">Marquer les esprits</p><div class="choix"><label><input type="checkbox" name="options" data-i="8" value="Parrainage de la pause-café, à son nom" data-prix="200000"><span class="n">Parrainage de la pause-café, à mon nom</span><b>200 000 F</b></label><label><input type="checkbox" name="options" data-i="9" value="Son logo sur tous nos supports" data-prix="300000"><span class="n">Mon logo sur tous nos supports</span><b>300 000 F</b></label></div>
+<div class="total" aria-live="polite"><span><span id="nb">Rien de choisi</span></span><strong id="total">0 FCFA</strong></div>
+<h2 class="sec">4. Mon paiement</h2><div class="choix" style="margin-top:10px"><label><input type="radio" name="paiement" value="En une fois, à la signature"><span class="n">En une fois, à la signature</span></label><label id="ech"><input type="radio" name="paiement" value="70 % à la signature, 30 % au plus tard le 15 janvier 2027"><span class="n">70 % à la signature, 30 % au plus tard le 15 janvier 2027</span></label></div>
+<h2 class="sec">5. Pour finir</h2><label class="q">Vous êtes… <span class="req">*</span></label><div class="choix"><label><input type="radio" name="membre" value="Adhérent de REC 242"> Adhérent de REC 242</label><label><input type="radio" name="membre" value="Inscrit, pas encore adhérent"> Inscrit, pas encore adhérent</label><label><input type="radio" name="membre" value="Je découvre REC 242"> Je découvre REC 242</label></div>
+<label class="q" for="demande">Une question ou une demande particulière ?</label><p class="aide">Facultatif.</p><textarea id="demande" maxlength="1000"></textarea>
+<div class="choix" style="margin-top:16px"><label><input type="checkbox" id="accord"><span class="n">J'ai lu <a href="contrat-partenariat.pdf" target="_blank" rel="noopener">le contrat (PDF)</a> et j'accepte ses conditions. <span class="req" style="color:#d62828">*</span></span></label></div>
+<input type="text" id="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+<p class="erreur" id="erreur" role="alert"></p>
+<button type="submit"><span id="txt-btn">Préparer mon contrat</span></button><p class="note">Le contrat est à signer par les deux parties.</p>
+</form></div>
+<div class="carte" id="merci"><h2>Votre contrat est prêt ! ✅</h2><p id="etat"></p><p>Total : <strong id="recap"></strong><br>À régler à la signature : <strong id="du"></strong></p>
+<a class="bouton" id="pdf" download="Contrat_partenariat_REC242.pdf">Ouvrir mon contrat (PDF)</a><a class="sec-b" id="partage" href="#" hidden>Enregistrer ou partager mon contrat</a>
+<ol style="margin-top:18px"><li>Relisez et signez votre contrat.</li><li>Renvoyez-le à contact@rec242.com ou sur WhatsApp, avec votre logo et vos visuels, de préférence avant le 15 janvier.</li><li>Réglez par MTN Mobile Money au <strong>(+242) 06 725 79 50</strong>, puis envoyez la capture du paiement sur WhatsApp. Votre place est confirmée après le paiement.</li></ol>
+<a class="sec-b" id="lien-wa" href="#">Écrire à REC 242 sur WhatsApp</a><p class="note">Le contrat ne s'ouvre pas ? Ouvrez cette page dans Safari ou Chrome, ou demandez-le-nous sur WhatsApp.</p></div>
+</main>
+<footer><div>Infos : <a href="https://wa.me/242067257950">(+242) 06 725 79 50</a></div><div><a href="mailto:contact@rec242.com">contact@rec242.com</a> · <a href="https://www.rec242.com">www.rec242.com</a></div><div style="font-size:.78rem;margin-top:8px">Récépissé n° 0342/26/MID/DBZV/SG/DDAT/SR du 9 décembre 2026<br>165, rue Charles de Foucauld, centre-ville, Brazzaville</div><div class="slogan">REC 242 – Se connecter. Entreprendre. Construire.</div></footer>
+<script src="pdf-lib.min.js" defer></script>
+<script>
+(function(){
+var POS={"num":[0,500.3,700.3,39.7],"entreprise":[0,140.2,604,385.5],"representant":[0,153.3,584.8,187.1],"fonction":[0,396.2,584.8,133.2],"siege":[0,127.1,565.5,204.1],"rccm":[0,387.5,565.5,133.2],"tel":[0,122.5,546.3,164.4],"email":[0,329.9,546.3,195.6],"p0":[0,78.7,335.2,9.9],"p1":[0,250.2,335.2,9.9],"p2":[0,423,335.2,9.9],"p3":[0,42.5,285.6,9.9],"o0":[1,46.8,756.6,9.9],"o1":[1,46.8,735.1,9.9],"o2":[1,46.8,713.5,9.9],"o3":[1,46.8,692,9.9],"o4":[1,46.8,670.5,9.9],"o5":[1,46.8,649,9.9],"o6":[1,46.8,627.5,9.9],"o7":[1,46.8,606,9.9],"o8":[1,46.8,570.2,9.9],"o9":[1,46.8,548.7,9.9],"total":[1,198,354.8,155.9],"pay1":[1,42.5,332.9,9.9],"pay2":[1,42.5,316.4,9.9],"j":[2,161.7,325.8,28.3],"m":[2,199.8,325.8,28.3],"a":[2,237.9,325.8,45.4],"signataire":[2,411.5,255.7,107.7]};
+var INCLUS={visibilite:[0,1],exposant:[0,1,2,5],premium:[0,1,2,3,6,9],aucun:[]};
+
+var FORMSPREE="https://formspree.io/f/mljrnzwq",WA="242067257950";
+var $=function(i){return document.getElementById(i)},un=function(n){return document.querySelector('input[name="'+n+'"]:checked')};
+var opts=[].slice.call(document.querySelectorAll('input[name="options"]')),f=$("form"),envoi=false;
+function fcfa(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g," ")+" FCFA"}
+function dates(){var t=Date.now();
+  if(t>=Date.parse("2027-01-16T00:00:00+01:00")){$("ech").hidden=true;var r=$("ech").querySelector("input");if(r.checked)r.checked=false}
+  if(t>=Date.parse("2027-01-21T00:00:00+01:00")){$("clos").hidden=false;$("bloc-form").hidden=true}}
+function calcul(){var p=un("pack"),s=p?+p.dataset.prix:0,inc=p?INCLUS[p.dataset.k]:[],n=0;
+  opts.forEach(function(c,i){var d=inc.indexOf(i)>=0;c.disabled=d;if(d)c.checked=false;c.closest("label").classList.toggle("inclus",d);
+    var b=c.closest("label").querySelector("b");b.dataset.p=b.dataset.p||b.textContent;b.textContent=d?"Compris":b.dataset.p;
+    if(c.checked){s+=+c.dataset.prix;n++}});
+  var a=[];if(p&&+p.dataset.prix)a.push(p.value);if(n)a.push(n+(n>1?" options":" option"));
+  $("nb").textContent=a.join(" + ")||"Rien de choisi";$("total").textContent=fcfa(s);return s}
+f.addEventListener("change",calcul);f.addEventListener("input",function(){$("erreur").style.display="none"});
+var q=new URLSearchParams(location.search).get("pack");if(q){var r0=[].filter.call(document.querySelectorAll('input[name="pack"]'),function(e){return e.dataset.k===q})[0];if(r0)r0.checked=true}
+window.addEventListener("pageshow",calcul);dates();calcul();
+function erreur(m,el){var e=$("erreur");e.textContent=m;e.style.display="block";(el||e).scrollIntoView({behavior:"smooth",block:"center"});if(el&&el.focus)el.focus({preventScroll:true})}
+function propre(t){return t.replace(/[\u2018\u2019]/g,"'").replace(/[\u201c\u201d]/g,'"').replace(/[\u00a0\u202f]/g," ").replace(/[^\x20-\x7e\u00a1-\u00ff\u0152\u0153\u20ac\u2013\u2014\u2026]/g,"")}
+async function contrat(v,total,pack,pay){
+  var L=PDFLib,rep=await fetch("contrat-partenariat.pdf");if(!rep.ok)throw new Error("modele");
+  var doc=await L.PDFDocument.load(await rep.arrayBuffer()),font=await doc.embedFont(L.StandardFonts.HelveticaBold),pg=doc.getPages(),bleu=L.rgb(.05,.16,.5);
+  function ecrire(k,t){t=propre(t||"");if(!t)return;var p=POS[k],s=10;while(s>5&&font.widthOfTextAtSize(t,s)>p[3]-4)s-=.25;pg[p[0]].drawText(t,{x:p[1]+2,y:p[2]+2.5,size:s,font:font,color:bleu})}
+  function cocher(k){var p=POS[k],x=p[1],y=p[2];[[2,5,4,2.4],[4,2.4,8,8]].forEach(function(a){pg[p[0]].drawLine({start:{x:x+a[0],y:y+a[1]},end:{x:x+a[2],y:y+a[3]},thickness:1.6,color:bleu})})}
+  ["entreprise","representant","fonction","siege","rccm","tel","email"].forEach(function(k){ecrire(k,v[k])});
+  ecrire("total",fcfa(total).replace(" FCFA",""));ecrire("signataire",v.representant+", "+v.fonction);
+  cocher("p"+["visibilite","exposant","premium","aucun"].indexOf(pack.dataset.k));
+  opts.forEach(function(c,i){if(c.checked)cocher("o"+i)});cocher(pay.value.indexOf("70")===0?"pay2":"pay1");
+  doc.setTitle("Contrat de partenariat REC 242");return new Blob([await doc.save()],{type:"application/pdf"})}
+f.addEventListener("submit",async function(e){e.preventDefault();if(envoi||$("_gotcha").value)return;dates();
+  var v={},m=null;["entreprise","representant","fonction","siege","activite","rccm","tel","email"].forEach(function(k){v[k]=$(k).value.trim();if(!v[k]&&k!=="rccm"&&!m)m=$(k)});
+  if(m)return erreur("Merci de remplir tous les champs marqués d'une *.",m);
+  if(v.tel.replace(/\D/g,"").length<8)return erreur("Vérifiez votre numéro de téléphone.",$("tel"));
+  if(!$("email").checkValidity())return erreur("Vérifiez votre adresse e-mail.",$("email"));
+  var total=calcul(),pack=un("pack"),pay=un("paiement"),mb=un("membre");
+  if(!pack)return erreur("Choisissez un pack, ou « Aucun pack, options seulement ».");
+  if(!total)return erreur("Cochez au moins une option.");
+  if(!pay)return erreur("Choisissez votre mode de paiement.");
+  if(!mb)return erreur("Dites-nous si vous êtes adhérent, inscrit ou si vous découvrez REC 242.");
+  if(!$("accord").checked)return erreur("Lisez le contrat et cochez la case pour accepter ses conditions.");
+  envoi=true;f.querySelector("button").disabled=true;$("txt-btn").textContent="Préparation…";
+  var lo=opts.filter(function(c){return c.checked}).map(function(c){return c.value+" ("+fcfa(+c.dataset.prix)+")"}).join(", ")||"Aucune";
+  var du=fcfa(pay.value.indexOf("70")===0?total*.7:total);
+  var data={"Formulaire":"Sponsoring 23 janvier","Entreprise":v.entreprise,"Nom et prénom":v.representant,"Fonction":v.fonction,"Siège social":v.siege,"Activité":v.activite,"RCCM":v.rccm||"Non renseigné","WhatsApp":v.tel,"email":v.email,"Pack":pack.value,"Options":lo,"Total":fcfa(total),"Paiement":pay.value,"À régler à la signature":du,"Situation":mb.value,"Demande particulière":$("demande").value.trim(),"Contrat lu et accepté":"Oui","Date de la demande":new Date().toLocaleString("fr-FR",{timeZone:"Africa/Brazzaville"}),"_subject":"Sponsoring 23 janvier – "+v.entreprise+" – "+fcfa(total)};
+  var ok=false,ctl=new AbortController(),tm=setTimeout(function(){ctl.abort()},15000);
+  try{ok=(await fetch(FORMSPREE,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data),signal:ctl.signal})).ok}catch(x){}clearTimeout(tm);
+  var msg=["*SPONSORING 23 JANVIER 2027*",""].concat(["Entreprise","Nom et prénom","Fonction","Siège social","Activité","WhatsApp","email","Pack","Options","Total","Paiement"].map(function(k){return "• "+k+" : "+data[k]})).join("\n");
+  $("lien-wa").href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);
+  $("etat").innerHTML=ok?"Votre demande est bien enregistrée chez REC 242.":"<strong>Dernière étape :</strong> la connexion n'a pas permis d'enregistrer votre demande. Touchez « Écrire à REC 242 sur WhatsApp » et envoyez le message déjà rédigé.";
+  $("recap").textContent=fcfa(total);$("du").textContent=du;
+  try{var b=await contrat(v,total,pack,pay);$("pdf").href=URL.createObjectURL(b);
+    var fi=new File([b],"Contrat_partenariat_REC242.pdf",{type:"application/pdf"});
+    if(navigator.canShare&&navigator.canShare({files:[fi]})){$("partage").hidden=false;$("partage").onclick=function(ev){ev.preventDefault();navigator.share({files:[fi],title:"Contrat de partenariat REC 242"}).catch(function(){})}}
+  }catch(x){$("pdf").href="contrat-partenariat.pdf";$("pdf").textContent="Ouvrir le contrat à remplir (PDF)"}
+  $("bloc-form").style.display="none";$("merci").style.display="block";window.scrollTo(0,0)});
+})();
+</script></body></html>

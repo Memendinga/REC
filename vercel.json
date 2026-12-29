@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/formulaires/visibilite-23-janvier/:p*",
+      "destination": "/formulaires/sponsoring-23-janvier/",
+      "permanent": false
+    },
+    {
       "source": "/((?!formulaires/).*)",
       "destination": "https://rec242.com/",
       "permanent": false
