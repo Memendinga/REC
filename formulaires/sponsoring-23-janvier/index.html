@@ -87,11 +87,13 @@ a.lien-adh{display:block;text-align:center;margin-top:12px;color:var(--vert);fon
 <div class="choix" style="margin-top:16px"><label><input type="checkbox" id="accord"><span class="n">J'ai lu <a href="contrat-partenariat.pdf" target="_blank" rel="noopener">le contrat (PDF)</a> et j'accepte ses conditions. <span class="req" style="color:#d62828">*</span></span></label></div>
 <input type="text" id="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
 <p class="erreur" id="erreur" role="alert"></p>
-<button type="submit"><span id="txt-btn">Préparer mon contrat</span></button><p class="note">Le contrat est à signer par les deux parties.</p>
+<button type="submit"><span id="txt-btn">Préparer mon contrat et payer</span></button><p class="note">Étape suivante : votre contrat à signer et le paiement par Mobile Money.</p>
 </form></div>
 <div class="carte" id="merci"><h2>Votre contrat est prêt ! ✅</h2><p id="etat"></p><p>Total : <strong id="recap"></strong><br>À régler à la signature : <strong id="du"></strong></p>
 <a class="bouton" id="pdf" download="Contrat_partenariat_REC242.pdf">Ouvrir mon contrat (PDF)</a><a class="sec-b" id="partage" href="#" hidden>Enregistrer ou partager mon contrat</a>
-<ol style="margin-top:18px"><li>Relisez et signez votre contrat.</li><li>Renvoyez-le à contact@rec242.com ou sur WhatsApp, avec votre logo et vos visuels, de préférence avant le 15 janvier.</li><li>Réglez par MTN Mobile Money au <strong>(+242) 06 725 79 50</strong>, puis envoyez la capture du paiement sur WhatsApp. Votre place est confirmée après le paiement.</li></ol>
+<p style="margin-top:14px">Relisez et signez votre contrat, puis renvoyez-le à contact@rec242.com ou sur WhatsApp, avec votre logo et vos visuels, de préférence avant le 15 janvier.</p>
+<a class="bouton" id="payer" href="#paiement" style="background:#f2b705;color:#0a4a20">Payer par Mobile Money</a>
+<div id="paiement" hidden style="margin-top:14px;border:2px solid #f2b705;border-radius:14px;padding:14px"><p><strong>1.</strong> Sur votre téléphone, envoyez <strong id="du2"></strong> par MTN Mobile Money au :</p><p style="font-size:1.35rem;font-weight:800;color:#0a4a20;text-align:center">06 725 79 50</p><a class="sec-b" id="copier" href="#">Copier le numéro</a><p style="margin-top:14px"><strong>2.</strong> Envoyez-nous la capture du paiement :</p><a class="bouton" id="paye" href="#">J'ai payé : envoyer la capture</a><p class="note">Votre place est confirmée après le paiement.</p></div>
 <a class="sec-b" id="lien-wa" href="#">Écrire à REC 242 sur WhatsApp</a><p class="note">Le contrat ne s'ouvre pas ? Ouvrez cette page dans Safari ou Chrome, ou demandez-le-nous sur WhatsApp.</p></div>
 </main>
 <footer><div>Infos : <a href="https://wa.me/242067257950">(+242) 06 725 79 50</a></div><div><a href="mailto:contact@rec242.com">contact@rec242.com</a> · <a href="https://www.rec242.com">www.rec242.com</a></div><div style="font-size:.78rem;margin-top:8px">Récépissé n° 0342/26/MID/DBZV/SG/DDAT/SR du 9 décembre 2026<br>165, rue Charles de Foucauld, centre-ville, Brazzaville</div><div class="slogan">REC 242 – Se connecter. Entreprendre. Construire.</div></footer>
@@ -116,7 +118,9 @@ function calcul(){var p=un("pack"),s=p?+p.dataset.prix:0,inc=p?INCLUS[p.dataset.
   $("nb").textContent=a.join(" + ")||"Rien de choisi";$("total").textContent=fcfa(s);return s}
 f.addEventListener("change",calcul);f.addEventListener("input",function(){$("erreur").style.display="none"});
 var q=new URLSearchParams(location.search).get("pack");if(q){var r0=[].filter.call(document.querySelectorAll('input[name="pack"]'),function(e){return e.dataset.k===q})[0];if(r0)r0.checked=true}
-window.addEventListener("pageshow",calcul);dates();calcul();
+window.addEventListener("pageshow",calcul);
+$("payer").addEventListener("click",function(e){e.preventDefault();$("paiement").hidden=false;$("paiement").scrollIntoView({behavior:"smooth",block:"center"})});
+$("copier").addEventListener("click",function(e){e.preventDefault();var b=$("copier");(navigator.clipboard?navigator.clipboard.writeText("067257950"):Promise.reject()).then(function(){b.textContent="Numéro copié ✓"}).catch(function(){b.textContent="Numéro : 067257950"})});dates();calcul();
 function erreur(m,el){var e=$("erreur");e.textContent=m;e.style.display="block";(el||e).scrollIntoView({behavior:"smooth",block:"center"});if(el&&el.focus)el.focus({preventScroll:true})}
 function propre(t){return t.replace(/[\u2018\u2019]/g,"'").replace(/[\u201c\u201d]/g,'"').replace(/[\u00a0\u202f]/g," ").replace(/[^\x20-\x7e\u00a1-\u00ff\u0152\u0153\u20ac\u2013\u2014\u2026]/g,"")}
 async function contrat(v,total,pack,pay){
@@ -149,7 +153,8 @@ f.addEventListener("submit",async function(e){e.preventDefault();if(envoi||$("_g
   var msg=["*SPONSORING 23 JANVIER 2027*",""].concat(["Entreprise","Nom et prénom","Fonction","Siège social","Activité","WhatsApp","email","Pack","Options","Total","Paiement"].map(function(k){return "• "+k+" : "+data[k]})).join("\n");
   $("lien-wa").href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);
   $("etat").innerHTML=ok?"Votre demande est bien enregistrée chez REC 242.":"<strong>Dernière étape :</strong> la connexion n'a pas permis d'enregistrer votre demande. Touchez « Écrire à REC 242 sur WhatsApp » et envoyez le message déjà rédigé.";
-  $("recap").textContent=fcfa(total);$("du").textContent=du;
+  $("recap").textContent=fcfa(total);$("du").textContent=du;$("du2").textContent=du;
+  $("paye").href="https://wa.me/"+WA+"?text="+encodeURIComponent("Bonjour REC 242, j'ai payé "+du+" par MTN Mobile Money pour le sponsoring du 23 janvier.\nEntreprise : "+v.entreprise+"\nPack : "+pack.value+"\nVoici la capture du paiement :");
   try{var b=await contrat(v,total,pack,pay);$("pdf").href=URL.createObjectURL(b);
     var fi=new File([b],"Contrat_partenariat_REC242.pdf",{type:"application/pdf"});
     if(navigator.canShare&&navigator.canShare({files:[fi]})){$("partage").hidden=false;$("partage").onclick=function(ev){ev.preventDefault();navigator.share({files:[fi],title:"Contrat de partenariat REC 242"}).catch(function(){})}}
